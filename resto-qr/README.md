@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M6 · PRD y blueprint (pre-entrega 6). Arrancar por el contexto del PRD con los 7 Must del MVP.
+**Próximo paso:** M6 · PRD y blueprint (pre-entrega 6). Contexto del PRD propuesto el 7 dic 2026 (problema con números, visión, North Star, OKR con el KR 1 final y alcance = MVP). Falta una decisión de Juan: ¿quién es el usuario del PRD? A) el comensal · B) el equipo · C) los dos, el comensal recibe el valor y el equipo lo produce (recomendada). Juan lee la teoría del M6 antes de seguir.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.

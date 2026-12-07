@@ -6,3 +6,4 @@
 - **26 nov 2026:** M4. Visión ("hasta que el 'no hay' sea cosa del pasado"), 3 pilares, North Star (% de agotados anticipados), inputs y OKR del primer trimestre. Pre-entrega 4 aprobada con 91%.
 - **6 dic 2026:** M5. 12 funcionalidades, RICE con el alcance en días de servicio, backlog con la regla de las habilitantes y roadmap en 3 fases (MVP: 38% del esfuerzo). Pre-entrega 5 enviada, esperando devolución.
 - **7 dic 2026:** se migra el trabajo de las pre-entregas 1 a 5 al formato del kit de producto. Quedan en borrador el outcome (falta línea base y guardias), los KPIs y guardias, y el backlog refinado. Próximo paso: M6, el PRD.
+- **7 dic 2026:** arranca el M6. Se propuso el contexto del PRD; queda pendiente la decisión del usuario del PRD (comensal, equipo o los dos; recomendado: los dos). Juan lee la teoría del M6 antes de seguir.
