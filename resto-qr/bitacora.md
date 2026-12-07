@@ -1,0 +1,8 @@
+# Bitácora · Resto QR
+
+- **19 oct 2026:** M1. Se define Resto QR (carta QR con disponibilidad al día), el modelo (instalación más mensualidad, sin planes) y el mapa de actores. Pre-entrega 1 aprobada con 91%.
+- **Oct 2026:** M2. 5 porqués hasta la causa raíz (falta un canal en tiempo real entre la cocina y el comensal), JTBD, competencia, nicho y propuesta de valor. Pre-entrega 2 aprobada con 88%.
+- **19 nov 2026:** M3. Árbol de oportunidades, hipótesis, umbral y encuestas (13 comensales, 13 personas de 2 locales). Veredicto: seguir. Riesgo aceptado: falta el test de usabilidad. Pre-entrega 3 aprobada con 92%.
+- **26 nov 2026:** M4. Visión ("hasta que el 'no hay' sea cosa del pasado"), 3 pilares, North Star (% de agotados anticipados), inputs y OKR del primer trimestre. Pre-entrega 4 aprobada con 91%.
+- **6 dic 2026:** M5. 12 funcionalidades, RICE con el alcance en días de servicio, backlog con la regla de las habilitantes y roadmap en 3 fases (MVP: 38% del esfuerzo). Pre-entrega 5 enviada, esperando devolución.
+- **7 dic 2026:** se migra el trabajo de las pre-entregas 1 a 5 al formato del kit de producto. Quedan en borrador el outcome (falta línea base y guardias), los KPIs y guardias, y el backlog refinado. Próximo paso: M6, el PRD.
