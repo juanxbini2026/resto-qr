@@ -1,7 +1,7 @@
 ---
 concepto: fuera
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "Fuera: Quedan pocos, vista de faltantes, resumen del dueño, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión"
 actualizado: 2026-12-09
 ---
@@ -34,7 +34,7 @@ actualizado: 2026-12-09
 
 ## Decisión
 
-- Propuesto el 9 dic 2026. Falta el OK de Juan.
+- **9 dic 2026:** aprobado por Juan.
 
 ## Evidencia
 

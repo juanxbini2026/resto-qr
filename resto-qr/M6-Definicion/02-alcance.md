@@ -1,7 +1,7 @@
 ---
 concepto: alcance
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "MVP: 7 funcionalidades en 3 bloques (preparar el local, la carta del comensal y el pase del equipo)"
 actualizado: 2026-12-09
 ---
@@ -31,7 +31,7 @@ actualizado: 2026-12-09
 
 ## Decisión
 
-- Propuesto el 9 dic 2026. Falta el OK de Juan.
+- **9 dic 2026:** aprobado por Juan.
 
 ## Evidencia
 
