@@ -34,3 +34,6 @@ actualizado: 2026-12-07
 - PE5.
 
 ## Preguntas abiertas
+
+- **Dependencias a la vista (devolución PE5):** sumar al roadmap un diagrama con flechas entre funcionalidades y fases (qué habilita a qué).
+- **Primer experimento:** usar el MVP para el primer test con usuarios y registrar la línea base de la North Star antes de construir la Fase 2.

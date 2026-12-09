@@ -46,3 +46,5 @@ actualizado: 2026-12-07
 - PE5.
 
 ## Preguntas abiertas
+
+- **Score vs. prioridad final (devolución PE5):** mostrar en la tabla del backlog dos columnas, el puesto por RICE y la prioridad final, con la etiqueta "habilitante" en cada excepción al orden numérico.

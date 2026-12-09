@@ -31,3 +31,5 @@ actualizado: 2026-12-07
 - PE5.
 
 ## Preguntas abiertas
+
+- Dibujarlas: hoy están en texto; la devolución de la PE5 pide un elemento gráfico (flechas entre funcionalidades y fases). Sirve también para el blueprint de la PE6.

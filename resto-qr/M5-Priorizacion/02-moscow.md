@@ -48,3 +48,7 @@ actualizado: 2026-12-07
 - 56 días con cambios = 54% de 104 (encuesta a locales). 30 días de cambios de carta (1 a 5 veces por semana). Los alcances de 11 y 12 son supuestos.
 
 ## Preguntas abiertas
+
+- **Convención de la confianza (devolución PE5):** usar una sola forma en toda la tabla. Propuesta: porcentaje (100% · 80% · 50%) y, si hace falta el número para la cuenta, aclararlo una vez en la escala (100% = 1).
+- **Después del piloto:** recalcular RICE con lo observado (alcance real, confianza con evidencia) y ver si las habilitantes siguen en el mismo orden.
+- **"Quedan pocos" (confianza 50%):** fijar antes del test de usabilidad qué resultado la adelanta, la mantiene o la replantea.
