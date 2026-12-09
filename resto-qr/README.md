@@ -5,7 +5,7 @@ cliente: ""
 modo: nuevo
 cursado_hasta: m5
 modulo_actual: m6
-actualizado: 2026-12-07
+actualizado: 2026-12-09
 artifact_slug: ""
 artifact_url: ""
 ---
@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M6 · PRD y blueprint (pre-entrega 6). Contexto del PRD propuesto el 7 dic 2026 (problema con números, visión, North Star, OKR con el KR 1 final y alcance = MVP). Falta una decisión de Juan: ¿quién es el usuario del PRD? A) el comensal · B) el equipo · C) los dos, el comensal recibe el valor y el equipo lo produce (recomendada). Juan lee la teoría del M6 antes de seguir.
+**Próximo paso:** M6 · PRD y blueprint (pre-entrega 6). Contexto listo (dos usuarios: el comensal recibe el valor y el equipo lo produce). Alcance y fuera de alcance propuestos: falta el OK de Juan. Después: user stories con Gherkin (leer la U2 del M6), requisitos no funcionales y blueprint.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -25,7 +25,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 - Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**59 % definido** · mapa: `mapa.html`
+**62 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -89,14 +89,14 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR de mesa bloquean al MVP; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
 
-### M6 · Definición · 0 % · leer · **acá estamos**
+### M6 · Definición · 25 % · leer · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ⬜ falta |  |
-| [Alcance](M6-Definicion/02-alcance.md) | ⬜ falta |  |
-| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ⬜ falta |  |
+| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✅ definido | Problema: el 92% de los comensales pidió algo que no había. Usuarios: el comensal recibe el valor y el equipo lo produce. Mide: % de agotados anticipados |
+| [Alcance](M6-Definicion/02-alcance.md) | ✏️ borrador | MVP: 7 funcionalidades en 3 bloques (preparar el local, la carta del comensal y el pase del equipo) |
+| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✏️ borrador | Fuera: Quedan pocos, vista de faltantes, resumen del dueño, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión |
 | [User stories](M6-Definicion/04-user-stories.md) | ⬜ falta |  |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ⬜ falta |  |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ⬜ falta |  |
