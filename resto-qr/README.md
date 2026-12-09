@@ -6,8 +6,8 @@ modo: nuevo
 cursado_hasta: m5
 modulo_actual: m6
 actualizado: 2026-12-09
-artifact_slug: ""
-artifact_url: ""
+artifact_slug: "01005a2d-3d46-4c3c-8c94-24d78096bf3e"
+artifact_url: "https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF"
 ---
 
 # Resto QR
