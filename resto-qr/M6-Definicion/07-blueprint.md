@@ -39,14 +39,16 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 ### Flujo C · Preparar el local (H1, H2, H3; una sola vez)
 1. Entrada: el dueño entra al panel.
 2. **VACÍO:** "Todavía no cargaste platos" + "Cargar el primero".
-3. Carga un plato → ¿Tiene nombre, precio y categoría? No → **ERROR:** se marca el campo que falta → vuelve a cargar.
-4. Crea un acceso por puesto → carga las mesas → descarga la hoja de QR.
-5. **ÉXITO:** los QR quedan en las mesas.
-6. Si después agrega una mesa → imprime solo ese QR; los anteriores siguen funcionando.
+3. Carga un plato (foto opcional) → ¿Tiene nombre, precio y categoría? No → **ERROR:** se marca el campo que falta → vuelve a cargar.
+4. Crea un acceso por puesto (cocina, barra, mostrador, salón) → imprime el QR del local, tantas copias como mesas.
+5. **ÉXITO:** el QR queda en las mesas y en el mostrador.
+6. Si un QR se rompe → lo reimprime: es el mismo y sigue funcionando.
 
 **Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 2 vacíos dibujados (carta sin platos y panel sin platos; la categoría vacía es una regla dentro del paso 5 del flujo A) y 1 carga. Las 7 historias tienen su camino en algún flujo.
 
 ## Decisión
+
+- **11 dic 2026 (revisión de la entrega):** el flujo C pasa a un único QR por local; se redibuja.
 
 - **11 dic 2026 (revisión del gate):** el flujo B suma la recuperación del "no hay" sin marcar, el primer día y la reactivación; el flujo C suma agregar una mesa. Los diagramas se redibujan en vertical para que se lean en A4.
 
@@ -54,7 +56,7 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 
 ## Evidencia
 
-- Tablero de FigJam con los 3 diagramas: https://www.figma.com/board/KvAZcN3TmTJdZAtCIQ8StF (versión vertical, la que va en el PDF)
+- Tablero de FigJam con los 3 diagramas: https://www.figma.com/board/RI14VHO5VFmYya08qpkxxV (versión final, la que va en el PDF; los tableros FIxtLOk5… y KvAZcN3T… quedaron viejos)
 - Capturas para el PDF: `entregas/pre-entrega-6/img/` (carpeta del curso, fuera de este repo).
 
 ## Preguntas abiertas

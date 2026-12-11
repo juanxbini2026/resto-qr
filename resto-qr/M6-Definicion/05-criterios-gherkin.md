@@ -2,7 +2,7 @@
 concepto: gherkin
 modulo: M6
 estado: ok
-resumen: "24 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 3 vacíos, 1 carga). Incluye la recuperación de la North Star y el día de servicio"
+resumen: "26 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 3 vacíos, 1 carga). Incluye la recuperación de la North Star y el día de servicio"
 actualizado: 2026-12-11
 ---
 
@@ -19,7 +19,8 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 
 ### H1 · Cargar platos
 - **Borde (vacío).** **Dado** que es la primera vez que entro al panel, **cuando** todavía no cargué ningún plato, **entonces** veo "Todavía no cargaste platos" **y** un botón "Cargar el primero".
-- **Feliz.** **Dado** que soy el dueño y entré al panel, **cuando** cargo un plato con nombre, precio y categoría, **entonces** el plato queda en la carta como disponible **y** el comensal lo ve en su categoría.
+- **Feliz.** **Dado** que soy el dueño y entré al panel, **cuando** cargo un plato con nombre, precio y categoría (la foto es opcional), **entonces** el plato queda en la carta como disponible **y** el comensal lo ve en su categoría.
+- **Feliz (editar).** **Dado** que un plato ya está en la carta, **cuando** le cambio el precio, **entonces** el comensal ve el precio nuevo en 5 segundos o menos.
 - **Borde (error).** **Dado** que estoy cargando un plato, **cuando** lo guardo sin nombre, sin precio o sin categoría, **entonces** no se guarda **y** veo marcado el campo que falta.
 
 ### H2 · Usuarios por puesto
@@ -27,19 +28,20 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 - **Borde (error).** **Dado** que di de baja el acceso de un puesto, **cuando** alguien intenta entrar con él, **entonces** no puede entrar **y** ve "Este acceso ya no está activo, pedile uno nuevo al encargado".
 - **Borde.** **Dado** que un puesto tiene la sesión abierta, **cuando** el dueño da de baja su acceso, **entonces** la sesión se cierra en 1 minuto o menos **y** ve el mismo mensaje.
 
-### H3 · Hoja de QR de mesa
-- **Feliz.** **Dado** que cargué 12 mesas, **cuando** pido la hoja de QR, **entonces** obtengo una hoja lista para imprimir con un QR por mesa **y** cada QR abre la carta del local.
-- **Borde.** **Dado** que ya imprimí los QR, **cuando** agrego la mesa 13, **entonces** puedo imprimir solo ese QR **y** los 12 anteriores siguen funcionando.
+### H3 · QR del local
+- **Feliz.** **Dado** que tengo la carta cargada, **cuando** indico cuántas copias necesito y pido el QR, **entonces** obtengo una hoja lista para imprimir **y** cada copia abre la carta del local.
+- **Borde.** **Dado** que un QR se rompió, **cuando** lo reimprimo, **entonces** es el mismo QR **y** sigue funcionando: el QR no cambia aunque cambie la carta.
 
 ### H4 · Carta del comensal
 - **Feliz.** **Dado** que estoy en la mesa, **cuando** escaneo el QR, **entonces** veo la carta en el navegador, sin instalar nada, **y** solo aparecen los platos disponibles, agrupados por categoría.
-- **Borde (carga).** **Dado** que la carta tarda en abrir, **cuando** espero, **entonces** veo la estructura de la carta cargando, y no una pantalla en blanco.
+- **Borde (carga).** **Dado** que la carta tarda más de 1 segundo en abrir, **cuando** espero, **entonces** veo la estructura de la carta cargando, y no una pantalla en blanco.
 - **Borde (error).** **Dado** que no tengo señal o el servidor no responde, **cuando** escaneo el QR, **entonces** veo "No pudimos cargar la carta" **y** un botón "Reintentar".
 - **Borde (vacío).** **Dado** que una categoría tiene todos sus platos agotados, **cuando** abro la carta, **entonces** esa categoría no aparece. **Y** si no queda ningún plato disponible, veo "Por ahora no hay platos disponibles, consultá al mozo".
 - **Borde.** **Dado** que tengo la carta abierta, **cuando** el local saca un plato, **entonces** el plato deja de verse en mi carta en 5 segundos o menos, sin que yo recargue la página.
 
 ### H5 · Confirmar la carta al llegar
-- **Feliz.** **Dado** que soy el primer puesto que entra al panel en el día, **cuando** entro, **entonces** veo todos los platos con su estado del último servicio, **y** al desmarcar los que hoy no hay y tocar "Confirmar", la carta queda publicada **y** se registra la hora de confirmación (KR 3).
+- **Feliz (ver).** **Dado** que soy el primer puesto que entra al panel en el día, **cuando** entro, **entonces** veo todos los platos con su estado del último servicio.
+- **Feliz (confirmar).** **Dado** que estoy en la pantalla de confirmación, **cuando** desmarco los que hoy no hay y toco "Confirmar", **entonces** la carta queda publicada **y** se registra la hora de confirmación (KR 3). **Y** los platos desmarcados no cuentan como agotados para la North Star: el comensal nunca los vio.
 - **Borde (recuperar la North Star).** **Dado** que estoy confirmando la carta, **cuando** el panel pregunta "¿Ayer hubo algún 'no hay' sin marcar?" y respondo cuántos, **entonces** se suman como agotados no anticipados del día anterior. Si respondo "no" o la salteo, no se suma nada.
 - **Borde.** **Dado** que es el primer día del local, **cuando** entro a confirmar, **entonces** todos los platos aparecen como disponibles.
 - **Borde.** **Dado** que nadie confirmó la carta todavía, **cuando** un comensal escanea el QR, **entonces** ve la carta con el estado del último servicio **y** ese día cuenta como "no confirmado a tiempo" para el KR 3.
@@ -58,6 +60,8 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 **Para el blueprint:** 4 errores (H1, H2, H4, H6), 3 vacíos (H1 y los dos de la H4) y 1 carga (H4).
 
 ## Decisión
+
+- **11 dic 2026 (revisión de la entrega):** H1 suma editar el precio y la foto opcional; H3 pasa a un único QR (borde: reimprimir); la carga de la H4 tiene umbral (1 segundo); la H5 se parte en ver y confirmar, y lo desmarcado al confirmar no cuenta para la North Star.
 
 - **11 dic 2026 (revisión del gate):** se suman el vacío de la H1 y la validación de los tres campos, la sesión abierta de la H2, la carta que se actualiza sola en la H4, la recuperación del "no hay" sin marcar, el primer día y el día de servicio (hasta las 6) en la H5, y el toque por error en la H7. La H7 pregunta "¿Alguien ya lo había pedido?".
 

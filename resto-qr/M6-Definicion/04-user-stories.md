@@ -19,9 +19,9 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 
 | # | Bloque | Historia | Se ata a |
 |---|---|---|---|
-| H1 | Preparar el local | **Como** dueño del local, **quiero** cargar mis platos con su precio y su categoría, **para** que la carta digital arranque con lo que de verdad vendo. | Sin carta no hay producto |
-| H2 | Preparar el local | **Como** dueño, **quiero** darle un acceso propio a cada puesto que sabe qué hay (cocina, barra, mostrador), **para** que cada uno marque lo suyo sin usar mi cuenta. | KR 1 |
-| H3 | Preparar el local | **Como** dueño, **quiero** imprimir una hoja con el QR de cada mesa, **para** que el comensal llegue a la carta sin pedírsela al mozo. | Entrada a la carta |
+| H1 | Preparar el local | **Como** dueño del local, **quiero** cargar y editar mis platos con su precio y su categoría, **para** que la carta digital muestre lo que de verdad vendo y al precio de hoy. | Sin carta no hay producto |
+| H2 | Preparar el local | **Como** dueño, **quiero** darle un acceso propio a cada puesto que sabe qué hay (cocina, barra, mostrador o salón), **para** que cada uno marque lo suyo sin usar mi cuenta. | KR 1 |
+| H3 | Preparar el local | **Como** dueño, **quiero** imprimir el QR del local, **para** ponerlo en las mesas y en el mostrador y que el comensal llegue a la carta sin pedírsela al mozo. | Entrada a la carta |
 | H4 | La carta del comensal | **Como** comensal sentado a la mesa, **quiero** ver en el celular solo los platos que hay hoy, **para** elegir rápido sin que me rechacen el pedido. | JTBD · pilar 2 |
 | H5 | El pase del equipo | **Como** quien abre el servicio (el primer puesto que entra al panel en el día), **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
 | H6 | El pase del equipo | **Como** cocinero, **quiero** sacar un plato de la carta en un toque cuando se agota, **para** que el próximo comensal no lo pida. | Pilar 1 |
@@ -35,6 +35,8 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 - **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
 
 ## Decisión
+
+- **11 dic 2026 (revisión de la entrega):** la H1 cubre alta y edición (como en la priorización), con la foto opcional. La H2 suma el puesto "Salón" para el mozo. La H3 pasa a un único QR por local: ningún indicador usa el conteo por mesa, y la idea original fue siempre un solo QR.
 
 - **11 dic 2026 (revisión del gate):** la H5 la hace el primer puesto que entra al panel en el día (no hace falta un rol de encargado). La H7 cambia su pregunta a "¿Alguien ya lo había pedido?" y su "para" se cumple en el MVP: en el piloto, el dueño recibe el número cada semana en un reporte armado a mano, hasta el resumen de la Fase 2.
 

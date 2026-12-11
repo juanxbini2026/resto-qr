@@ -28,6 +28,8 @@ actualizado: 2026-12-11
 
 ## Decisión
 
+- **11 dic 2026 (M6):** un plato desmarcado al confirmar la carta del día no cuenta como agotado (el comensal nunca lo vio). Mientras "Quedan pocos" no exista (Fase 2), ningún agotado cuenta como anticipado sin preguntar.
+
 - **11 dic 2026 (M6):** la pregunta del motivo pasa a ser "¿Alguien ya lo había pedido?" Sí / No. El registro guarda el puesto, no la persona. La recuperación del día siguiente queda como escenario de la H5.
 
 - **25 nov 2026:** la North Star se mide con el motivo al desactivar. Se descartaron las métricas automáticas.

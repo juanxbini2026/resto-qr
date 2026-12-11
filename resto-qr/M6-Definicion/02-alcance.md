@@ -3,7 +3,7 @@ concepto: alcance
 modulo: M6
 estado: ok
 resumen: "MVP: 7 funcionalidades en 3 bloques (preparar el local, la carta del comensal y el pase del equipo)"
-actualizado: 2026-12-09
+actualizado: 2026-12-11
 ---
 
 # Alcance
@@ -19,9 +19,9 @@ actualizado: 2026-12-09
 
 | Bloque | Funcionalidad | Usuario | Para qué |
 |---|---|---|---|
-| **Preparar el local** (una vez) | Cargar platos y precios | Dueño | Sin carta no hay nada que mostrar |
+| **Preparar el local** (una vez) | Cargar y editar platos y precios (foto opcional) | Dueño | Sin carta no hay nada que mostrar |
 | | Usuarios por puesto | Dueño | Cada puesto que sabe qué hay tiene su acceso (KR 1) |
-| | Hoja de QR de mesa | Dueño | El comensal llega a la carta desde la mesa |
+| | QR del local para imprimir (uno solo para todas las mesas) | Dueño | El comensal llega a la carta desde la mesa o el mostrador |
 | **La carta del comensal** | Carta QR solo con lo disponible | Comensal | Ve solo lo que hay hoy (pilar 2) |
 | **El pase del equipo** (cada día) | Confirmar la carta al llegar | Quien abre el servicio | El servicio arranca sin platos que no hay (KR 3) |
 | | Activar o desactivar un plato | Quien sabe qué hay | El agotado desaparece de la carta en un toque |
