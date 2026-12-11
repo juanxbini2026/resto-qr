@@ -12,3 +12,4 @@
 - **9 dic 2026:** Juan aprueba el alcance (MVP de 7 funcionalidades en 3 bloques) y el fuera de alcance (Fase 2 y 3, y los límites de la estrategia).
 - **11 dic 2026:** M6. Juan aprueba las 7 user stories (una por funcionalidad del MVP: 3 del dueño, 1 del comensal y 3 del equipo). Sigue: criterios Gherkin con casos borde.
 - **11 dic 2026:** M6. Juan aprueba los criterios Gherkin (17 escenarios: 4 errores, 2 vacíos, 1 carga) y la regla de que sin confirmar el comensal ve el último estado. Sigue: requisitos no funcionales.
+- **11 dic 2026:** M6. Juan aprueba 6 requisitos no funcionales medibles (carga, tiempo real, toques, sin conexión, accesos y privacidad, WCAG AA). La disponibilidad queda para la Fase 2. Sigue: blueprint.

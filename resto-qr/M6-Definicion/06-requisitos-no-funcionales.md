@@ -1,9 +1,9 @@
 ---
 concepto: nfr
 modulo: M6
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "6 requisitos medibles: carta en ≤ 3 s, cambio visible en ≤ 5 s, sacar un plato en ≤ 2 toques, sin conexión reintenta cada 10 s, accesos propios sin datos del comensal, WCAG 2.1 AA"
+actualizado: 2026-12-11
 ---
 
 # Requisitos no funcionales
@@ -15,8 +15,27 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+| # | Tipo | Requisito medible | Por qué | Se ata a |
+|---|---|---|---|---|
+| R1 | Rendimiento | La carta del comensal abre en **3 segundos o menos** con 4G, en el 95% de los escaneos | Si tarda, el comensal le pide la carta al mozo y el QR pierde | H4 · riesgo "que el comensal no escanee" |
+| R2 | Tiempo real | Un cambio de disponibilidad se ve en la carta en **5 segundos o menos**, en el 95% de los casos | Es la promesa del producto: lo que ves es lo que hay | H6 · pilar 2 |
+| R3 | Uso en pleno servicio | Sacar un plato lleva **2 toques como máximo** desde la pantalla principal del panel, contando la pregunta del motivo | El cocinero no deja lo que está haciendo | H6, H7 · pilar 1 |
+| R4 | Trabajo sin conexión | Sin conexión, el panel guarda el cambio, **reintenta cada 10 segundos** y avisa "revisá la conexión" si pasa **1 minuto** sin guardar | En las cocinas la señal es mala | Borde de la H6 |
+| R5 | Seguridad y privacidad | Cada puesto entra con su acceso propio; uno dado de baja **deja de funcionar en 1 minuto o menos**. El comensal **no se registra** y no se le pide ni se guarda ningún dato personal | El dueño controla quién toca la carta y el comensal no paga con sus datos | H2 · [boundaries](../M4-Estrategia/03-boundaries.md) |
+| R6 | Accesibilidad | La carta cumple **WCAG 2.1 nivel AA**: contraste de 4,5:1 o más y texto ampliable al 200% sin que se rompa la página | El supuesto más riesgoso son los mayores de 50 | H4 · [supuesto del M3](../M3-Validacion/03-supuesto-riesgoso.md) |
+
+**Fuera a propósito:** la disponibilidad del servicio ("99,5% del tiempo en horario de servicio"). Es real, pero no se puede medir con honestidad en un piloto de 2 a 4 locales sin monitoreo.
+
 ## Decisión
+
+- **11 dic 2026:** Juan aprueba los 6 requisitos. La disponibilidad queda como pregunta abierta para la Fase 2.
 
 ## Evidencia
 
+- [Criterios Gherkin](05-criterios-gherkin.md): R2, R3 y R4 bajan a números los bordes de la H6 y la H7.
+- [Riesgos de entrada](../M1-Actores/04-riesgos.md) y [supuesto más riesgoso](../M3-Validacion/03-supuesto-riesgoso.md).
+
 ## Preguntas abiertas
+
+- Disponibilidad del servicio: definir el umbral y cómo se monitorea antes de la Fase 2.
+- R1 y R2 se miden en el piloto: hace falta registrar los tiempos de carga y de propagación (pasa al M7, eventos).
