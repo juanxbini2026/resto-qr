@@ -2,7 +2,7 @@
 concepto: gherkin
 modulo: M6
 estado: ok
-resumen: "17 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado"
+resumen: "24 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 3 vacíos, 1 carga). Incluye la recuperación de la North Star y el día de servicio"
 actualizado: 2026-12-11
 ---
 
@@ -15,15 +15,17 @@ actualizado: 2026-12-11
 
 ## Desarrollo
 
-Cada [historia](04-user-stories.md) lleva su camino feliz y al menos un caso borde. Los bordes marcados como error, vacío o carga pasan al [blueprint](07-blueprint.md) como estados del sistema.
+Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los marcados como error, vacío o carga aparecen en el [blueprint](07-blueprint.md) como estados del sistema.
 
 ### H1 · Cargar platos
+- **Borde (vacío).** **Dado** que es la primera vez que entro al panel, **cuando** todavía no cargué ningún plato, **entonces** veo "Todavía no cargaste platos" **y** un botón "Cargar el primero".
 - **Feliz.** **Dado** que soy el dueño y entré al panel, **cuando** cargo un plato con nombre, precio y categoría, **entonces** el plato queda en la carta como disponible **y** el comensal lo ve en su categoría.
-- **Borde.** **Dado** que estoy cargando un plato, **cuando** lo guardo sin precio, **entonces** no se guarda **y** veo marcado el campo que falta.
+- **Borde (error).** **Dado** que estoy cargando un plato, **cuando** lo guardo sin nombre, sin precio o sin categoría, **entonces** no se guarda **y** veo marcado el campo que falta.
 
 ### H2 · Usuarios por puesto
 - **Feliz.** **Dado** que soy el dueño, **cuando** creo el acceso "Cocina", **entonces** quien entra con ese acceso ve el panel de disponibilidad **y** no puede editar precios ni crear usuarios.
 - **Borde (error).** **Dado** que di de baja el acceso de un puesto, **cuando** alguien intenta entrar con él, **entonces** no puede entrar **y** ve "Este acceso ya no está activo, pedile uno nuevo al encargado".
+- **Borde.** **Dado** que un puesto tiene la sesión abierta, **cuando** el dueño da de baja su acceso, **entonces** la sesión se cierra en 1 minuto o menos **y** ve el mismo mensaje.
 
 ### H3 · Hoja de QR de mesa
 - **Feliz.** **Dado** que cargué 12 mesas, **cuando** pido la hoja de QR, **entonces** obtengo una hoja lista para imprimir con un QR por mesa **y** cada QR abre la carta del local.
@@ -31,26 +33,33 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y al menos un caso bor
 
 ### H4 · Carta del comensal
 - **Feliz.** **Dado** que estoy en la mesa, **cuando** escaneo el QR, **entonces** veo la carta en el navegador, sin instalar nada, **y** solo aparecen los platos disponibles, agrupados por categoría.
-- **Borde (vacío).** **Dado** que una categoría tiene todos sus platos agotados, **cuando** abro la carta, **entonces** esa categoría no aparece. **Y** si no queda ningún plato disponible, veo "Por ahora no hay platos disponibles, consultá al mozo".
-- **Borde (error).** **Dado** que no tengo señal o el servidor no responde, **cuando** escaneo el QR, **entonces** veo "No pudimos cargar la carta" **y** un botón "Reintentar".
 - **Borde (carga).** **Dado** que la carta tarda en abrir, **cuando** espero, **entonces** veo la estructura de la carta cargando, y no una pantalla en blanco.
+- **Borde (error).** **Dado** que no tengo señal o el servidor no responde, **cuando** escaneo el QR, **entonces** veo "No pudimos cargar la carta" **y** un botón "Reintentar".
+- **Borde (vacío).** **Dado** que una categoría tiene todos sus platos agotados, **cuando** abro la carta, **entonces** esa categoría no aparece. **Y** si no queda ningún plato disponible, veo "Por ahora no hay platos disponibles, consultá al mozo".
+- **Borde.** **Dado** que tengo la carta abierta, **cuando** el local saca un plato, **entonces** el plato deja de verse en mi carta en 5 segundos o menos, sin que yo recargue la página.
 
 ### H5 · Confirmar la carta al llegar
-- **Feliz.** **Dado** que soy quien abre el servicio, **cuando** entro al panel, **entonces** veo todos los platos con su estado del último servicio, **y** al desmarcar los que hoy no hay y tocar "Confirmar", la carta queda publicada **y** se registra la hora de confirmación (KR 3).
+- **Feliz.** **Dado** que soy el primer puesto que entra al panel en el día, **cuando** entro, **entonces** veo todos los platos con su estado del último servicio, **y** al desmarcar los que hoy no hay y tocar "Confirmar", la carta queda publicada **y** se registra la hora de confirmación (KR 3).
+- **Borde (recuperar la North Star).** **Dado** que estoy confirmando la carta, **cuando** el panel pregunta "¿Ayer hubo algún 'no hay' sin marcar?" y respondo cuántos, **entonces** se suman como agotados no anticipados del día anterior. Si respondo "no" o la salteo, no se suma nada.
+- **Borde.** **Dado** que es el primer día del local, **cuando** entro a confirmar, **entonces** todos los platos aparecen como disponibles.
 - **Borde.** **Dado** que nadie confirmó la carta todavía, **cuando** un comensal escanea el QR, **entonces** ve la carta con el estado del último servicio **y** ese día cuenta como "no confirmado a tiempo" para el KR 3.
+- **Borde (qué es un día).** **Dado** que el local cierra a las 2 de la mañana, **cuando** alguien escanea a la 1:30, **entonces** cuenta para el día de servicio que empezó la tarde anterior (el día de servicio termina a las 6 de la mañana). **Y** un día sin escaneos no cuenta para el KR 3, ni a favor ni en contra.
 
 ### H6 · Sacar un plato
 - **Feliz.** **Dado** que un plato está disponible, **cuando** lo toco en el panel, **entonces** queda como agotado **y** deja de verse en la carta del comensal en 5 segundos o menos.
 - **Borde (error).** **Dado** que el panel no tiene conexión, **cuando** saco un plato, **entonces** veo "No se guardó: sin conexión" **y** el panel reintenta solo. Mientras no se guarde, el plato sigue en la carta.
-- **Borde.** **Dado** que un plato está agotado, **cuando** lo vuelvo a tocar, **entonces** vuelve a la carta.
+- **Borde.** **Dado** que un plato está agotado, **cuando** lo vuelvo a tocar, **entonces** vuelve a la carta en 5 segundos o menos.
 
 ### H7 · Motivo al sacar un plato
-- **Feliz.** **Dado** que saco un plato, **cuando** el panel pregunta "¿Se agotó, o ya se rechazó un pedido?" y elijo una opción con un toque, **entonces** se registra el motivo **y** ese agotado cuenta para la North Star.
-- **Borde.** **Dado** que saco un plato en pleno servicio, **cuando** cierro la pregunta sin elegir, **entonces** el plato se saca igual **y** el motivo queda "sin dato", sin contar para la North Star. Medir nunca frena la acción principal (pilar 1).
+- **Feliz.** **Dado** que saco un plato, **cuando** el panel pregunta "¿Alguien ya lo había pedido?" y respondo con un toque, **entonces** "No" lo registra como agotado anticipado **y** "Sí", como no anticipado. Los dos cuentan para la North Star.
+- **Borde.** **Dado** que saco un plato en pleno servicio, **cuando** cierro la pregunta sin responder, **entonces** el plato se saca igual **y** el motivo queda "sin dato", sin contar para la North Star. Medir nunca frena la acción principal (pilar 1).
+- **Borde (toque por error).** **Dado** que saqué un plato, **cuando** lo vuelvo a activar dentro del minuto, **entonces** no cuenta como agotado para la North Star.
 
-**Para el blueprint:** 4 errores (H2, H4, H6 y validación de H1), 2 vacíos (H4) y 1 carga (H4).
+**Para el blueprint:** 4 errores (H1, H2, H4, H6), 3 vacíos (H1 y los dos de la H4) y 1 carga (H4).
 
 ## Decisión
+
+- **11 dic 2026 (revisión del gate):** se suman el vacío de la H1 y la validación de los tres campos, la sesión abierta de la H2, la carta que se actualiza sola en la H4, la recuperación del "no hay" sin marcar, el primer día y el día de servicio (hasta las 6) en la H5, y el toque por error en la H7. La H7 pregunta "¿Alguien ya lo había pedido?".
 
 - **11 dic 2026:** Juan aprueba los criterios. Incluye la regla de la H5: si nadie confirmó la carta, el comensal ve el estado del último servicio (no una carta vacía, que rompería el servicio) y ese día cuenta como no confirmado para el KR 3.
 
@@ -62,5 +71,5 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y al menos un caso bor
 
 ## Preguntas abiertas
 
-- Los 5 segundos de la H6 se fijan como requisito no funcional medible.
-- Si la H6 trabaja sin conexión, ¿cuánto reintenta antes de avisar que hace falta revisar la red? Se define en los requisitos no funcionales.
+- Resueltas en los [requisitos no funcionales](06-requisitos-no-funcionales.md) (R2 y R4).
+- Dos puestos tocan el mismo plato y uno estaba sin conexión: ¿cuál gana? Pasa a [preguntas abiertas](08-preguntas-abiertas.md).

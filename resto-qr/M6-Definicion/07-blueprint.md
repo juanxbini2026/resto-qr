@@ -2,7 +2,7 @@
 concepto: blueprint
 modulo: M6
 estado: ok
-resumen: "3 flujos: el comensal mira la carta, el pase del equipo y preparar el local; 4 errores, 2 vacíos y 1 carga"
+resumen: "3 flujos (el comensal, el pase del equipo, preparar el local) con 4 errores, 2 vacíos y 1 carga; dibujados en FigJam"
 actualizado: 2026-12-11
 ---
 
@@ -28,12 +28,13 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 
 ### Flujo B · El pase del equipo (H2, H5, H6, H7)
 1. Entrada: abre la app de su puesto.
-2. ¿El acceso está activo? No → **ERROR:** "Este acceso ya no está activo, pedile uno nuevo al encargado".
-3. ¿La carta ya se confirmó hoy? No → ve los platos con el estado del último servicio → desmarca lo que no hay → Confirmar → **ÉXITO:** carta publicada y hora registrada (KR 3).
-4. Panel de disponibilidad → toca el plato que se agotó.
-5. Pregunta del motivo → ¿Eligió? Sí → se registra el motivo · No → "sin dato", sigue igual (R3: 2 toques como máximo).
-6. ¿Hay conexión? No → **ERROR:** "No se guardó: sin conexión", reintenta cada 10 segundos; si pasa 1 minuto, avisa "revisá la conexión" (R4).
-7. **ÉXITO:** el plato sale de la carta → vuelve al panel.
+2. ¿El acceso está activo? No → **ERROR:** "Este acceso ya no está activo, pedile uno nuevo al encargado" (también si se da de baja con la sesión abierta).
+3. ¿La carta ya se confirmó hoy? No → ve los platos con el estado del último servicio (el primer día, todos disponibles) → desmarca lo que no hay → "¿Ayer hubo algún 'no hay' sin marcar?" → Confirmar → **ÉXITO:** carta publicada y hora registrada (KR 3).
+4. Panel de disponibilidad → ¿qué toca?
+   - **Un plato disponible** → "¿Alguien ya lo había pedido?" → ¿Respondió? Sí → se registra · No → "sin dato", sigue igual (R3: 2 toques como máximo).
+   - **Un plato agotado** → se reactiva (si fue dentro del minuto, no cuenta como agotado).
+5. ¿Hay conexión? No → **ERROR:** "No se guardó: sin conexión", reintenta cada 10 segundos; si pasa 1 minuto, avisa "revisá la conexión" (R4).
+6. **ÉXITO:** la carta cambia en 5 segundos o menos → vuelve al panel.
 
 ### Flujo C · Preparar el local (H1, H2, H3; una sola vez)
 1. Entrada: el dueño entra al panel.
@@ -41,16 +42,19 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 3. Carga un plato → ¿Tiene nombre, precio y categoría? No → **ERROR:** se marca el campo que falta → vuelve a cargar.
 4. Crea un acceso por puesto → carga las mesas → descarga la hoja de QR.
 5. **ÉXITO:** los QR quedan en las mesas.
+6. Si después agrega una mesa → imprime solo ese QR; los anteriores siguen funcionando.
 
-**Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 2 vacíos y 1 carga. Las 7 historias tienen su camino en algún flujo.
+**Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 2 vacíos dibujados (carta sin platos y panel sin platos; la categoría vacía es una regla dentro del paso 5 del flujo A) y 1 carga. Las 7 historias tienen su camino en algún flujo.
 
 ## Decisión
+
+- **11 dic 2026 (revisión del gate):** el flujo B suma la recuperación del "no hay" sin marcar, el primer día y la reactivación; el flujo C suma agregar una mesa. Los diagramas se redibujan en vertical para que se lean en A4.
 
 - **11 dic 2026:** Juan aprueba los 3 flujos (A, B y C). Con A y B alcanzaba para la consigna; el C se suma para que la H1 y la H3 también estén dibujadas.
 
 ## Evidencia
 
 - Tablero de FigJam con los 3 diagramas: https://www.figma.com/board/FIxtLOk5ENjWq9DvN8RtmK
-- Capturas para el PDF: `entregas/pe6/img/blueprint-a.svg`, `-b.svg` y `-c.svg` (carpeta del curso, fuera de este repo).
+- Capturas para el PDF: `entregas/pre-entrega-6/img/` (carpeta del curso, fuera de este repo).
 
 ## Preguntas abiertas

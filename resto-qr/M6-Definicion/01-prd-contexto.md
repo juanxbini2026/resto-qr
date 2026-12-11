@@ -16,8 +16,8 @@ actualizado: 2026-12-11
 ## Desarrollo
 
 **Problema (con números).** El comensal se entera de que un plato no hay recién cuando lo pide.
-- Al 92% de los comensales encuestados le pasó (al 46%, varias veces).
-- En los locales, el 77% lo marca como su mayor frustración y el 46% no comunica los faltantes: el cliente se entera al pedir.
+- Al 92% de los comensales encuestados le pasó (al 46%, varias veces). Muestra: 13 comensales.
+- En los locales, el 77% lo marca como su mayor frustración y el 46% no comunica los faltantes: el cliente se entera al pedir. Muestra: 13 personas de 2 locales.
 - Causa raíz: no hay un canal en tiempo real entre quien sabe qué hay y lo que ve el comensal antes de pedir.
 
 **Usuarios: los dos, con roles distintos.**
@@ -26,7 +26,7 @@ actualizado: 2026-12-11
 |---|---|---|
 | **Comensal** | Recibe el valor | Ver en el celular solo lo que hay hoy, para elegir sin que le rechacen el pedido |
 | **Equipo del local**: quien sabe qué hay (cocina, barra, mostrador) | Produce el valor | Marcar un agotado en un toque, en pleno servicio, sin dejar lo que está haciendo |
-| **Equipo del local**: quien abre el servicio | Produce el valor | Confirmar la carta antes del primer comensal |
+| **Equipo del local**: quien abre el servicio (el primer puesto que entra al panel en el día) | Produce el valor | Confirmar la carta antes del primer comensal |
 
 El dueño paga y configura (carga la carta, da de alta los puestos), pero no es quien usa el producto cada día.
 
@@ -39,7 +39,7 @@ El dueño paga y configura (carga la carta, da de alta los puestos), pero no es 
 - **KR 2:** de 0 a 2 locales pagando después de una prueba gratis de 30 días.
 - **KR 3:** de 0 a 80% de días con la carta confirmada antes del primer comensal, medido como el primer escaneo del QR del día.
 
-**Cambio respecto de la estrategia entregada en el M4:** el KR 1 pasó de medir puestos dados de alta a medir puestos que *usan* el panel cada semana, porque dar de alta no prueba el hábito.
+**Cambios respecto de la estrategia entregada en el M4:** el KR 1 del one-pager entregado medía "70% de mesas que escanean"; pasó a medir puestos que *usan* el panel cada semana, porque el valor lo produce el equipo y escanear no prueba el hábito. El KR 3 ahora dice cómo se mide el "primer comensal" (el primer escaneo del día, como ya definía el input 2). **KR 2:** en el piloto, los cobros se registran a mano.
 
 ## Decisión
 

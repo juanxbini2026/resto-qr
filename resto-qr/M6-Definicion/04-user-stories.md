@@ -23,9 +23,9 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 | H2 | Preparar el local | **Como** dueño, **quiero** darle un acceso propio a cada puesto que sabe qué hay (cocina, barra, mostrador), **para** que cada uno marque lo suyo sin usar mi cuenta. | KR 1 |
 | H3 | Preparar el local | **Como** dueño, **quiero** imprimir una hoja con el QR de cada mesa, **para** que el comensal llegue a la carta sin pedírsela al mozo. | Entrada a la carta |
 | H4 | La carta del comensal | **Como** comensal sentado a la mesa, **quiero** ver en el celular solo los platos que hay hoy, **para** elegir rápido sin que me rechacen el pedido. | JTBD · pilar 2 |
-| H5 | El pase del equipo | **Como** encargado que abre el servicio, **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
+| H5 | El pase del equipo | **Como** quien abre el servicio (el primer puesto que entra al panel en el día), **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
 | H6 | El pase del equipo | **Como** cocinero, **quiero** sacar un plato de la carta en un toque cuando se agota, **para** que el próximo comensal no lo pida. | Pilar 1 |
-| H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** indicar con un toque si se agotó antes de que alguien lo pidiera o después, **para** que el local sepa cuántos "no hay" evitó. | North Star |
+| H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** responder con un toque si alguien ya lo había pedido, **para** que el local sepa cada semana cuántos "no hay" le evitó la carta. | North Star |
 
 **INVEST:**
 - **Valiosa:** cada "para" se ata a una decisión anterior (columna "Se ata a").
@@ -35,6 +35,8 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 - **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
 
 ## Decisión
+
+- **11 dic 2026 (revisión del gate):** la H5 la hace el primer puesto que entra al panel en el día (no hace falta un rol de encargado). La H7 cambia su pregunta a "¿Alguien ya lo había pedido?" y su "para" se cumple en el MVP: en el piloto, el dueño recibe el número cada semana en un reporte armado a mano, hasta el resumen de la Fase 2.
 
 - **11 dic 2026:** Juan aprueba las 7 historias tal como se propusieron. Se mantienen separadas aunque tengan dependencias, que quedan anotadas.
 

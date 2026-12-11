@@ -2,7 +2,7 @@
 concepto: abiertas
 modulo: M6
 estado: ok
-resumen: "Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 6 preguntas; ninguna bloquea construir el MVP"
+resumen: "Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP"
 actualizado: 2026-12-11
 ---
 
@@ -18,6 +18,17 @@ actualizado: 2026-12-11
 **Pregunta de oro: ¿hay algún punto donde el sistema necesite un dato que no tenemos?**
 Sí, uno: el KR 3 pide la carta confirmada "antes del primer comensal", y Resto QR no ve la puerta ni los pedidos. **Resuelto:** el primer comensal es el **primer escaneo del QR del día**, un dato que el producto ya registra (H4). Así lo definía el [input 2](../M4-Estrategia/05-inputs.md); ahora se dice también en el KR.
 
+**Supuestos (bloque de validación del PRD):**
+- Los locales del piloto tienen señal en el salón para que el comensal abra la carta (R1).
+- Quien sabe qué hay tiene un celular o la computadora del local a mano durante el servicio.
+- El comensal sigue pidiendo a través del mozo: el QR solo informa.
+- El equipo responde la pregunta del motivo con sinceridad (por eso el registro guarda el puesto y no la persona).
+
+**Riesgos:**
+- **Riesgo aceptado:** el test de usabilidad con mayores de 50 no se hizo. Si la carta no se entiende, la adopción del comensal cae (lo mide el R7 de accesibilidad y el test antes de la Fase 2).
+- Si nadie marca (riesgo operativo del M1), la carta vuelve a mentir: lo vigilan el KR 1 y el KR 3.
+- **KR 2:** ninguna historia lo cubre porque en el piloto el cobro es manual; se mide con los cobros registrados a mano.
+
 **Preguntas que quedan:**
 
 | # | Pregunta | Quién responde | ¿Bloquea? |
@@ -26,8 +37,9 @@ Sí, uno: el KR 3 pide la carta confirmada "antes del primer comensal", y Resto 
 | 2 | ¿Qué disponibilidad del servicio se promete y cómo se monitorea? | Juan (desarrollo) | No: Fase 2 |
 | 3 | ¿Los mayores de 50 escanean y entienden la carta? (test de usabilidad con 5 comensales y 3 encargados) | Juan, con usuarios | No el MVP; sí la Fase 2 |
 | 4 | Si muchos motivos quedan "sin dato" (H7), ¿desde qué porcentaje la North Star deja de ser confiable? | Juan, con los datos de las primeras 2 semanas | No |
-| 5 | En un café sin cocina, ¿quién marca los agotados: el mostrador o el encargado? | Los locales del piloto | No |
-| 6 | El JTBD del comensal menciona el precio, que quedó fuera de la North Star: ¿se saca? | Juan, para la entrega final | No |
+| 5 | Si dos puestos tocan el mismo plato y uno estaba sin conexión con el cambio en cola, ¿cuál gana? | Juan (desarrollo) | No: se define al construir la H6 |
+| 6 | En un café sin cocina, ¿quién marca los agotados: el mostrador o el encargado? | Los locales del piloto | No |
+| 7 | El JTBD del comensal menciona el precio, que quedó fuera de la North Star: ¿se saca? | Juan, para la entrega final | No |
 
 ## Decisión
 
