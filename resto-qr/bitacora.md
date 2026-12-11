@@ -13,3 +13,4 @@
 - **11 dic 2026:** M6. Juan aprueba las 7 user stories (una por funcionalidad del MVP: 3 del dueño, 1 del comensal y 3 del equipo). Sigue: criterios Gherkin con casos borde.
 - **11 dic 2026:** M6. Juan aprueba los criterios Gherkin (17 escenarios: 4 errores, 2 vacíos, 1 carga) y la regla de que sin confirmar el comensal ve el último estado. Sigue: requisitos no funcionales.
 - **11 dic 2026:** M6. Juan aprueba 6 requisitos no funcionales medibles (carga, tiempo real, toques, sin conexión, accesos y privacidad, WCAG AA). La disponibilidad queda para la Fase 2. Sigue: blueprint.
+- **11 dic 2026:** M6. Blueprint dibujado en FigJam: 3 flujos (el comensal, el pase del equipo y preparar el local), con 4 errores, 2 vacíos y 1 carga. Sigue: preguntas abiertas y el PDF de la pre-entrega 6.
