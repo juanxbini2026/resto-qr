@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M6 · PRD completo. Sigue: armar el PDF de la pre-entrega 6 (10 páginas como máximo) desde los archivos de M6-Definicion y el blueprint en FigJam.
+**Próximo paso:** subir el PDF de la pre-entrega 6 (después de la revisión final). Después: M7 · métricas (pre-entrega 7, se habilita el 12 dic).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.

@@ -54,7 +54,7 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 
 ## Evidencia
 
-- Tablero de FigJam con los 3 diagramas: https://www.figma.com/board/FIxtLOk5ENjWq9DvN8RtmK
+- Tablero de FigJam con los 3 diagramas: https://www.figma.com/board/KvAZcN3TmTJdZAtCIQ8StF (versión vertical, la que va en el PDF)
 - Capturas para el PDF: `entregas/pre-entrega-6/img/` (carpeta del curso, fuera de este repo).
 
 ## Preguntas abiertas
