@@ -75,5 +75,7 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 
 ## Preguntas abiertas
 
+- **Devolución de la PE6 (94%):** uniformar todos los escenarios con la misma estructura visual y la misma capitalización (Dado que / Cuando / Entonces). Para la entrega final.
+
 - Resueltas en los [requisitos no funcionales](06-requisitos-no-funcionales.md) (R2 y R4).
 - Dos puestos tocan el mismo plato y uno estaba sin conexión: ¿cuál gana? Pasa a [preguntas abiertas](08-preguntas-abiertas.md).

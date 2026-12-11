@@ -20,3 +20,6 @@ actualizado: 2026-12-07
 ## Evidencia
 
 ## Preguntas abiertas
+
+- **Viene de la devolución de la PE6:** instrumentar los eventos que miden la North Star y los KR en el piloto, y el método de R1 (carga ≤ 3 s) y R2 (cambio ≤ 5 s): eventos, ventana y cálculo del percentil 95.
+- **Viene de la devolución de la PE5:** línea base de la North Star en el primer experimento.

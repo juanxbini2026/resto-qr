@@ -4,7 +4,7 @@ una_linea: "Carta digital por QR que muestra solo lo que hay hoy, mantenida por 
 cliente: ""
 modo: nuevo
 cursado_hasta: m5
-modulo_actual: m6
+modulo_actual: m7
 actualizado: 2026-12-11
 artifact_slug: "01005a2d-3d46-4c3c-8c94-24d78096bf3e"
 artifact_url: "https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF"
@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** Juan sube el PDF de la pre-entrega 6 (antes: tablero de FigJam público). Después: M7 · métricas (pre-entrega 7, se habilita el 12 dic).
+**Próximo paso:** M7 · métricas (pre-entrega 7, se habilita el 12 dic). Arrancar por los eventos: instrumentar la North Star, los KR, R1 y R2 (pedido de la devolución de la PE6).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -89,7 +89,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR de mesa bloquean al MVP; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
 
-### M6 · Definición · 100 % · leer · **acá estamos**
+### M6 · Definición · 100 % · leer
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
@@ -103,7 +103,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | 3 flujos (el comensal, el pase del equipo, preparar el local) con 4 errores, 2 vacíos y 1 carga; dibujados en FigJam |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP |
 
-### M7 · Métricas · 0 % · leer
+### M7 · Métricas · 0 % · leer · **acá estamos**
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
