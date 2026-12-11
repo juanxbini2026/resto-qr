@@ -2,7 +2,7 @@
 concepto: gherkin
 modulo: M6
 estado: ok
-resumen: "16 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado"
+resumen: "17 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado"
 actualizado: 2026-12-11
 ---
 

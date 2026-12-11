@@ -98,7 +98,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | MVP: 7 funcionalidades en 3 bloques (preparar el local, la carta del comensal y el pase del equipo) |
 | [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Quedan pocos, vista de faltantes, resumen del dueño, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión |
 | [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | 7 historias, una por funcionalidad del MVP: 3 del dueño (preparar el local), 1 del comensal (la carta) y 3 del equipo (el pase) |
-| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 16 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado |
+| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 17 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ⬜ falta |  |
 | [Blueprint](M6-Definicion/07-blueprint.md) | ⬜ falta |  |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ⬜ falta |  |
