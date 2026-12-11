@@ -1,9 +1,9 @@
 ---
 concepto: stories
 modulo: M6
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "7 historias, una por funcionalidad del MVP: 3 del dueño (preparar el local), 1 del comensal (la carta) y 3 del equipo (el pase)"
+actualizado: 2026-12-11
 ---
 
 # User stories
@@ -15,8 +15,34 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+Una historia por cada funcionalidad del MVP, en el orden del flujo y con los bloques del [alcance](02-alcance.md).
+
+| # | Bloque | Historia | Se ata a |
+|---|---|---|---|
+| H1 | Preparar el local | **Como** dueño del local, **quiero** cargar mis platos con su precio y su categoría, **para** que la carta digital arranque con lo que de verdad vendo. | Sin carta no hay producto |
+| H2 | Preparar el local | **Como** dueño, **quiero** darle un acceso propio a cada puesto que sabe qué hay (cocina, barra, mostrador), **para** que cada uno marque lo suyo sin usar mi cuenta. | KR 1 |
+| H3 | Preparar el local | **Como** dueño, **quiero** imprimir una hoja con el QR de cada mesa, **para** que el comensal llegue a la carta sin pedírsela al mozo. | Entrada a la carta |
+| H4 | La carta del comensal | **Como** comensal sentado a la mesa, **quiero** ver en el celular solo los platos que hay hoy, **para** elegir rápido sin que me rechacen el pedido. | JTBD · pilar 2 |
+| H5 | El pase del equipo | **Como** encargado que abre el servicio, **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
+| H6 | El pase del equipo | **Como** cocinero, **quiero** sacar un plato de la carta en un toque cuando se agota, **para** que el próximo comensal no lo pida. | Pilar 1 |
+| H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** indicar con un toque si se agotó antes de que alguien lo pidiera o después, **para** que el local sepa cuántos "no hay" evitó. | North Star |
+
+**INVEST:**
+- **Valiosa:** cada "para" se ata a una decisión anterior (columna "Se ata a").
+- **Independiente:** no del todo, y se dice explícitamente. La H7 vive dentro del flujo de la H6; la H4 necesita la H1 y la H3; la H5 a la H7 necesitan la H2. Son las [dependencias del M5](../M5-Priorizacion/06-dependencias.md). No se fusionan, porque cada una se prueba por separado.
+- **Negociable:** dicen qué y para qué, no cómo (no hay pantallas ni tecnología).
+- **Estimable y Small:** las 7 suman las 4,5 semanas del MVP ([estimación](../M5-Priorizacion/07-estimacion.md)); ninguna pasa de una semana.
+- **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
+
 ## Decisión
+
+- **11 dic 2026:** Juan aprueba las 7 historias tal como se propusieron. Se mantienen separadas aunque tengan dependencias, que quedan anotadas.
 
 ## Evidencia
 
+- [Alcance](02-alcance.md) (7 funcionalidades en 3 bloques) y [Piezas candidatas](../M5-Priorizacion/01-piezas.md).
+- Roles del [contexto del PRD](01-prd-contexto.md).
+
 ## Preguntas abiertas
+
+- ¿El cocinero de la H6 y la H7 es siempre la cocina, o en un café es quien atiende el mostrador? El rol es "quien sabe qué hay"; "cocinero" se usa como ejemplo concreto.

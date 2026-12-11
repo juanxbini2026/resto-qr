@@ -10,3 +10,4 @@
 - **9 dic 2026:** devolución de la pre-entrega 5 (93%). Se anotan como preguntas abiertas del M5: separar score RICE y prioridad final en el backlog, una sola convención para la confianza, dibujar las dependencias, línea base de la North Star en el primer experimento y criterio previo para "Quedan pocos".
 - **9 dic 2026:** M6. Juan decide que el PRD tiene dos usuarios: el comensal recibe el valor y el equipo lo produce. Contexto del PRD escrito. Alcance (MVP de 7 funcionalidades en 3 bloques) y fuera de alcance propuestos, a la espera del OK.
 - **9 dic 2026:** Juan aprueba el alcance (MVP de 7 funcionalidades en 3 bloques) y el fuera de alcance (Fase 2 y 3, y los límites de la estrategia).
+- **11 dic 2026:** M6. Juan aprueba las 7 user stories (una por funcionalidad del MVP: 3 del dueño, 1 del comensal y 3 del equipo). Sigue: criterios Gherkin con casos borde.
