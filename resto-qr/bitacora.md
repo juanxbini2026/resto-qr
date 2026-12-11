@@ -14,3 +14,4 @@
 - **11 dic 2026:** M6. Juan aprueba los criterios Gherkin (17 escenarios: 4 errores, 2 vacíos, 1 carga) y la regla de que sin confirmar el comensal ve el último estado. Sigue: requisitos no funcionales.
 - **11 dic 2026:** M6. Juan aprueba 6 requisitos no funcionales medibles (carga, tiempo real, toques, sin conexión, accesos y privacidad, WCAG AA). La disponibilidad queda para la Fase 2. Sigue: blueprint.
 - **11 dic 2026:** M6. Blueprint dibujado en FigJam: 3 flujos (el comensal, el pase del equipo y preparar el local), con 4 errores, 2 vacíos y 1 carga. Sigue: preguntas abiertas y el PDF de la pre-entrega 6.
+- **11 dic 2026:** M6. Pregunta de oro: el primer comensal del KR 3 se mide como el primer escaneo del QR del día (ya lo decía el input 2; ahora también el KR). Preguntas abiertas cargadas: ninguna bloquea el MVP. PRD completo; sigue el PDF de la pre-entrega 6.

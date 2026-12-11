@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M6 · pre-entrega 6. PRD aprobado salvo las preguntas abiertas (pregunta de oro: cómo sabe el sistema cuándo llega el primer comensal). Después: armar el PDF de la entrega.
+**Próximo paso:** M6 · PRD completo. Sigue: armar el PDF de la pre-entrega 6 (10 páginas como máximo) desde los archivos de M6-Definicion y el blueprint en FigJam.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -25,7 +25,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 - Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**70 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**71 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -89,7 +89,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR de mesa bloquean al MVP; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
 
-### M6 · Definición · 88 % · leer · **acá estamos**
+### M6 · Definición · 100 % · leer · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
@@ -101,7 +101,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 17 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 2 vacíos, 1 carga). Sin confirmar, el comensal ve el último estado |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | 6 requisitos medibles: carta en ≤ 3 s, cambio visible en ≤ 5 s, sacar un plato en ≤ 2 toques, sin conexión reintenta cada 10 s, accesos propios sin datos del comensal, WCAG 2.1 AA |
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | 3 flujos: el comensal mira la carta, el pase del equipo y preparar el local; 4 errores, 2 vacíos y 1 carga |
-| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ⬜ falta |  |
+| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 6 preguntas; ninguna bloquea construir el MVP |
 
 ### M7 · Métricas · 0 % · leer
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso

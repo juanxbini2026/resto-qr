@@ -3,7 +3,7 @@ concepto: contexto
 modulo: M6
 estado: ok
 resumen: "Problema: el 92% de los comensales pidió algo que no había. Usuarios: el comensal recibe el valor y el equipo lo produce. Mide: % de agotados anticipados"
-actualizado: 2026-12-09
+actualizado: 2026-12-11
 ---
 
 # PRD: contexto
@@ -37,7 +37,7 @@ El dueño paga y configura (carga la carta, da de alta los puestos), pero no es 
 **OKR del primer trimestre.** Objetivo: que los primeros locales incorporen la rutina del pase, para que sus comensales pidan con confianza.
 - **KR 1:** de 0 a 80% de los puestos declarados que marcan o confirman algo cada semana.
 - **KR 2:** de 0 a 2 locales pagando después de una prueba gratis de 30 días.
-- **KR 3:** de 0 a 80% de días con la carta confirmada antes del primer comensal.
+- **KR 3:** de 0 a 80% de días con la carta confirmada antes del primer comensal, medido como el primer escaneo del QR del día.
 
 **Cambio respecto de la estrategia entregada en el M4:** el KR 1 pasó de medir puestos dados de alta a medir puestos que *usan* el panel cada semana, porque dar de alta no prueba el hábito.
 

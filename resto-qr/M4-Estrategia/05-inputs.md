@@ -3,7 +3,7 @@ concepto: inputs
 modulo: M4
 estado: ok
 resumen: Puestos que saben qué hay con acceso activo · días con la carta confirmada antes del primer comensal
-actualizado: 2026-12-07
+actualizado: 2026-12-11
 ---
 
 # Inputs
