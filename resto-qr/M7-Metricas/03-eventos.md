@@ -19,7 +19,7 @@ actualizado: 2026-12-12
 
 | Evento | Qué guarda | Alimenta |
 |---|---|---|
-| `cuenta_creada` | local, fecha | [Funnel](02-funnel.md) paso 3 |
+| `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay) | [Funnel](02-funnel.md) paso 3 · [loop de referidos](05-loops-adquisicion.md) |
 | `qr_impreso` | local, fecha | Funnel paso 4 |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
 | `carta_abierta` | local, hora, tiempo de carga, tipo de conexión, interno sí/no | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |

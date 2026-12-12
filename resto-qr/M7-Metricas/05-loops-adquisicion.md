@@ -1,8 +1,8 @@
 ---
 concepto: loops
 modulo: M7
-estado: borrador
-resumen: "Canal: venta directa con prospección por Instagram (locales que publican plato del día o carta de estación). Riesgo: depende de las horas de Juan. Falta el loop"
+estado: ok
+resumen: "Canal: venta directa con prospección por Instagram. Riesgo: depende de las horas de Juan. Loop del MVP: referido con un mes gratis desde el resumen semanal"
 actualizado: 2026-12-12
 ---
 
@@ -34,9 +34,30 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 - **Cómo se controla:** se miden las **horas por local que llega al "Aha!"** (el costo por cliente medido en horas), con un tope fijado antes del piloto.
 - **Si se pasa el tope:** es la señal para adelantar el alta por cuenta propia de la Fase 3.
 
+### Loop de referidos
+
+**MVP: referido entre dueños, con un mes gratis, desde el resumen semanal.**
+
+| Paso del loop | En Resto QR |
+|---|---|
+| Input | El dueño recibe su resumen de la semana: "esta semana tu carta evitó 12 'no hay'". Es su "Aha!" hecho número |
+| Acción | Debajo del resumen: "¿Conocés otro local con carta que cambia? Si se suma, tenés un mes gratis" |
+| Output | Un local nuevo llega recomendado por un par, sin que Juan lo busque |
+| Reinversión | El local nuevo llega al "Aha!", recibe su resumen y el ciclo sigue |
+
+- **Por qué:** sale después del valor (no es un botón de "compartir" suelto), se apoya en la confianza entre dueños (barrio, proveedores, empleados) y ataca el riesgo del canal: que todo dependa de las horas de Juan.
+- **Cómo se mide:** `cuenta_creada` guarda `referido_por` ([eventos](03-eventos.md)). Métrica: locales nuevos por referido / locales activos, por mes.
+- **Si no hay retención, se frena:** el loop solo arranca en locales que llegaron al "Aha!".
+
+**Fase posterior: el equipo que cambia de local.** En gastronomía el personal rota mucho: un cocinero o mozo que usó Resto QR lo pide en su próximo local. Es natural y no cuesta nada, pero en el MVP no se puede activar ni medir, porque no se guardan datos de las personas ([R6](../M6-Definicion/06-requisitos-no-funcionales.md)).
+
+**Consideradas y no elegidas:** la carta del día como historia de Instagram (loop de contenido; pide una funcionalidad nueva) y la marca al pie de la carta del comensal (puede molestarle al dueño y convierte poco).
+
 ## Decisión
 
 - **12 dic 2026 (M7):** Juan aprueba la venta directa con prospección por Instagram como canal principal, con el riesgo de que dependa de sus horas. Corrige la señal de prospección: no "se terminó el…", que es muy poco probable en Instagram, sino las publicaciones de plato del día, especiales o carta de estación.
+
+- **12 dic 2026 (M7):** Juan elige el referido con un mes gratis desde el resumen semanal para el MVP, y el loop del equipo que cambia de local para una fase posterior. Quedan afuera la historia de Instagram y la marca al pie de la carta.
 
 ## Evidencia
 
@@ -45,5 +66,5 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 
 ## Preguntas abiertas
 
-- **Loop / referidos:** ¿hay un loop natural que traiga locales sin que Juan los busque? Falta definirlo.
+- Loop del equipo: en qué fase entra y cómo se activa sin romper el R6 (por ejemplo, que la persona lo pida por su cuenta). Se ubica al revisar el roadmap.
 - Tope de horas por local que llega al "Aha!": se fija antes del piloto.
