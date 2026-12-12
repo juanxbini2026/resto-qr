@@ -5,7 +5,7 @@ cliente: ""
 modo: nuevo
 cursado_hasta: m5
 modulo_actual: m7
-actualizado: 2026-12-11
+actualizado: 2026-12-12
 artifact_slug: "01005a2d-3d46-4c3c-8c94-24d78096bf3e"
 artifact_url: "https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF"
 ---
@@ -16,16 +16,16 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M7 · métricas (pre-entrega 7, se habilita el 12 dic). Arrancar por los eventos: instrumentar la North Star, los KR, R1 y R2 (pedido de la devolución de la PE6).
+**Próximo paso:** M7 · funnel hasta el momento "Aha!", separando adquisición de activación (pre-entrega 7, vence el 19 dic). Después, los eventos: la ficha operativa de la North Star, los KR, los KPIs, R1 y R2.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
 - Ajustar la pantalla C3 del prototipo: el plato agotado se oculta.
-- Ficha operativa de la North Star y KPIs operativos (para la pre-entrega 7).
+- Ficha operativa de la North Star (para la pre-entrega 7, en Eventos).
 - Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**71 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**72 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -62,7 +62,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Experimento o datos](M3-Validacion/05-experimento.md) | ⚠️ riesgo aceptado | Dos encuestas (13 comensales y 13 personas de 2 locales) y un prototipo de 8 pantallas; falta el test de usabilidad |
 | [Veredicto](M3-Validacion/06-veredicto.md) | ✅ definido | Seguir: el problema es real (92% / 77%) y la adopción no es la traba; pagar depende de ver una demo |
 
-### M4 · Estrategia · 94 %
+### M4 · Estrategia · 100 %
 ¿Adónde vamos y cómo medimos? → entrega: La vara para medir
 
 | Concepto | Estado | Resumen |
@@ -74,7 +74,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Inputs](M4-Estrategia/05-inputs.md) | ✅ definido | Puestos que saben qué hay con acceso activo · días con la carta confirmada antes del primer comensal |
 | [Objetivo (O)](M4-Estrategia/06-objetivo.md) | ✅ definido | Que los primeros locales incorporen la rutina del pase, para que sus comensales pidan con confianza |
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | KR1 de 0 a 80% de puestos activos por semana · KR2 de 0 a 2 locales pagando · KR3 de 0 a 80% de días con la carta confirmada |
-| [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✏️ borrador | Guardia: "quedan pocos" en menos de 1 de cada 5 platos. Faltan la ficha operativa y los KPIs operativos |
+| [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | KPIs: carta en 3 s o menos (comensal) · agotados marcados en el servicio (equipo) · locales activos en la semana 4 (dueño). Guardia: "quedan pocos" en menos de 1 de cada 5 platos |
 
 ### M5 · Priorización · 93 %
 ¿Qué va primero? → entrega: Must y su orden
