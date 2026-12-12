@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** M7 · cuello de botella (el último concepto), después el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** armar el PDF de la pre-entrega 7 desde el M7 y el concepto KPI / guardias (vence el 19 dic). Después, el M8.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -24,7 +24,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 - Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**82 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**85 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -102,7 +102,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | 3 flujos (el comensal, el pase del equipo, preparar el local) con 4 errores, 2 vacíos y 1 carga; dibujados en FigJam |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP |
 
-### M7 · Métricas · 80 % · leer · **acá estamos**
+### M7 · Métricas · 100 % · leer · **acá estamos**
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
@@ -110,7 +110,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [AARRR](M7-Metricas/01-aarrr.md) | ✅ definido | Adquisición: contacto a cuenta creada · Activación: hasta el primer agotado anticipado · Retención: semana 4 · Revenue: paga tras 30 días · Referidos: un mes gratis desde el resumen semanal |
 | [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | Funnel del local en 7 pasos: adquisición hasta la cuenta creada, activación hasta el "Aha!" (el primer agotado anticipado). Cuello probable: preparar el local |
 | [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | 6 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star |
-| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ⬜ falta |  |
+| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: el cuello natural es preparar el local (valor), que Juan absorbe en la instalación; en el piloto se espera en el "Aha!" (interacción). Umbral: 3 de 4 locales en la primera semana |
 | [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa con prospección por Instagram. Riesgo: depende de las horas de Juan. Loop del MVP: referido con un mes gratis desde el resumen semanal |
 
 ### M8 · Comunicación · 0 % · leer
