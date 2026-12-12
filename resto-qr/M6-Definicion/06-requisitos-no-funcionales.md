@@ -40,7 +40,6 @@ actualizado: 2026-12-11
 
 ## Preguntas abiertas
 
-- **Devolución de la PE6 (94%):** documentar el método de medición de R1 y R2: qué eventos se registran, la ventana de medición y cómo se calcula el percentil 95. Va en el M7 (eventos).
+- **Devolución de la PE6 (94%):** el método de medición de R1 y R2 quedó resuelto el 12 dic 2026 en [Eventos](../M7-Metricas/03-eventos.md).
 
 - Disponibilidad del servicio: definir el umbral y cómo se monitorea antes de la Fase 2.
-- R1 y R2 se miden en el piloto: hace falta registrar los tiempos de carga y de propagación (pasa al M7, eventos).

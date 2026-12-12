@@ -41,4 +41,4 @@ actualizado: 2026-12-11
 
 ## Preguntas abiertas
 
-- Ficha operativa de la North Star (pedida en la devolución de la PE4).
+- Ficha operativa: resuelta el 12 dic 2026 en [Eventos](../M7-Metricas/03-eventos.md).

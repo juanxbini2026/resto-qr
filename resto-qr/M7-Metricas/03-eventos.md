@@ -1,9 +1,9 @@
 ---
 concepto: eventos
 modulo: M7
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "6 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star"
+actualizado: 2026-12-12
 ---
 
 # Evento por paso
@@ -15,11 +15,55 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+### Los 6 eventos
+
+| Evento | Qué guarda | Alimenta |
+|---|---|---|
+| `cuenta_creada` | local, fecha | [Funnel](02-funnel.md) paso 3 |
+| `qr_impreso` | local, fecha | Funnel paso 4 |
+| `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
+| `carta_abierta` | local, hora, tiempo de carga, tipo de conexión, interno sí/no | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
+| `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato), origen (en el servicio o recuperado al día siguiente) | **North Star** · funnel paso 7 · KPI 2 · KR 1 |
+| `cambio_visto` | local, plato, hora del servidor al guardar, hora del servidor al recibirlo la carta abierta | **R2** |
+
+- **Fuera del producto:** los pasos 1 y 2 del funnel (contacto y demo) y el pago del KR 2 van en la planilla de Juan, porque en el MVP la venta y el cobro los hace él.
+- **Sin datos personales** ([R6](../M6-Definicion/06-requisitos-no-funcionales.md)): ningún evento guarda quién es el comensal ni qué persona del equipo marcó; solo el puesto.
+- **Qué número sale de cada evento:**
+  - **KR 1:** puestos con al menos un `carta_confirmada` o `plato_agotado` en la semana / puestos declarados.
+  - **KR 3:** días en que el primer `carta_confirmada` es anterior al primer `carta_abierta` (no interno) / días con escaneos.
+  - **KPI 1, 2 y 3:** con las fórmulas de [KPI / guardias](../M4-Estrategia/08-kpi-guardias.md).
+
+### Ficha operativa de la North Star
+
+| Campo | Valor |
+|---|---|
+| Nombre | % de agotados anticipados |
+| Fórmula | `plato_agotado` con respuesta "anticipado" / todos los `plato_agotado` con respuesta (anticipado + no anticipado) |
+| Evento | `plato_agotado` |
+| Ventana | Semanal, de lunes a domingo |
+| Agregación | Sumada entre locales (total de anticipados / total de agotados), no promedio de porcentajes |
+| Exclusiones | Plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
+| Recuperación | Los "no hay" sin marcar que se registran al día siguiente entran con origen "recuperado" y cuentan como no anticipados |
+| Quién la mira | Juan, cada lunes, por local y en total. El dueño ve el total semanal de su local |
+| Señal de alerta | Que las respuestas "sin dato" pasen de 1 de cada 5: la North Star deja de ser confiable |
+
+### Cómo se miden R1 y R2
+
+- **Ventana:** semanal (lunes a domingo), sumando todos los locales.
+- **Percentil 95:** se ordenan los tiempos de la semana de menor a mayor y se toma el valor que deja abajo al 95%. Con 200 escaneos, es el número 190. Si ese valor es de 3 s o menos, R1 se cumple; si es de 5 s o menos, R2 se cumple.
+- **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. Se guarda en `carta_abierta`. Se segmenta por tipo de conexión.
+- **R2 (cambio ≤ 5 s):** la carta abierta recibe el cambio con la hora del servidor en que se guardó, y avisa al servidor cuando lo muestra. Las dos horas son del servidor, así que no importa si el reloj del celular está mal. Se guarda en `cambio_visto`.
+- **Tráfico interno:** los escaneos desde un dispositivo con un acceso del panel abierto se marcan como internos y no cuentan (U3: limpiar el tráfico interno).
+
 ## Decisión
+
+- **12 dic 2026 (M7):** Juan aprueba los 6 eventos, la ficha operativa de la North Star y el método de R1 y R2 (percentil 95 semanal, horas del servidor, sin tráfico interno). Responde a las devoluciones de la PE4 (ficha) y de la PE6 (medición de R1 y R2).
 
 ## Evidencia
 
+- Devolución de la PE4: pidió la ficha operativa de la North Star.
+- Devolución de la PE6 (94%): pidió los eventos, la ventana y el cálculo del percentil 95 de R1 y R2.
+
 ## Preguntas abiertas
 
-- **Viene de la devolución de la PE6:** instrumentar los eventos que miden la North Star y los KR en el piloto, y el método de R1 (carga ≤ 3 s) y R2 (cambio ≤ 5 s): eventos, ventana y cálculo del percentil 95.
-- **Viene de la devolución de la PE5:** línea base de la North Star en el primer experimento.
+- **Viene de la devolución de la PE5:** línea base de la North Star. Sale de las primeras 2 semanas del piloto, antes de mirar los resultados del trimestre.
