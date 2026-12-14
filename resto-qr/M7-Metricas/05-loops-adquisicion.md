@@ -2,8 +2,8 @@
 concepto: loops
 modulo: M7
 estado: ok
-resumen: "Canal: venta directa con prospección por Instagram. Riesgo: depende de las horas de Juan. Loop del MVP: referido con un mes gratis desde el resumen semanal"
-actualizado: 2026-12-12
+resumen: "Canal: venta directa con prospección por Instagram. Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal"
+actualizado: 2026-12-14
 ---
 
 # Loops / adquisición
@@ -28,10 +28,16 @@ actualizado: 2026-12-12
   - **SEM:** cuesta plata por clics de esa misma gente.
   - El SEO de intención transaccional ("carta digital con stock en tiempo real") queda para la Fase 3, cuando el alta sea por cuenta propia ([roadmap](../M5-Priorizacion/04-roadmap.md)).
 
-### Riesgo específico: el canal depende de Juan
+### Riesgo específico del canal: que los mensajes no se lean
+
+Un mensaje directo a una cuenta que no te sigue cae en "solicitudes", y la mayoría nunca se abre. Si se mandan muchos, Instagram puede limitar la cuenta. Y el canal solo ve a los locales que publican.
+- **Mitigación:** antes de escribir, seguir la cuenta e interactuar con una o dos publicaciones; mensajes personalizados (nombrando el plato del día que publicaron) y como máximo 10 por día; los locales cercanos se visitan en persona, lo que además cubre a los que no publican.
+- **Cómo se mide (umbral fijado antes):** la tasa de respuesta de los primeros 20 mensajes. Si responden menos de 1 de cada 5, la visita en persona pasa a ser el canal principal.
+
+### Segundo riesgo, del modelo de venta: depende de las horas de Juan
 
 Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se satura.
-- **Cómo se controla:** se miden las **horas por local que llega al "Aha!"** (el costo por cliente medido en horas), con un tope fijado antes del piloto.
+- **Tope:** 6 horas por local hasta el "Aha!" (1 de contacto, 1 de demo, 3 de instalación y 1 de seguimiento). Es el costo por cliente medido en horas.
 - **Si se pasa el tope:** es la señal para adelantar el alta por cuenta propia de la Fase 3.
 
 ### Loop de referidos
@@ -59,6 +65,8 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 
 ## Decisión
 
+- **14 dic 2026 (revisión del M7):** Juan aprueba el riesgo propio del canal (mensajes de Instagram que no se leen, límites por mandar muchos, locales que no publican), con el umbral de 1 de cada 5 respuestas en los primeros 20 mensajes, y el tope de 6 horas por local hasta el "Aha!" como segundo riesgo, del modelo de venta.
+
 - **12 dic 2026 (M7):** Juan aprueba la venta directa con prospección por Instagram como canal principal, con el riesgo de que dependa de sus horas. Corrige la señal de prospección: no "se terminó el…", que es muy poco probable en Instagram, sino las publicaciones de plato del día, especiales o carta de estación.
 
 - **12 dic 2026 (M7):** Juan elige el referido con un mes gratis desde el resumen semanal para el MVP, y el loop del equipo que cambia de local para una fase posterior. Quedan afuera la historia de Instagram y la marca al pie de la carta. El mismo día, Juan suma el resumen del dueño al MVP como funcionalidad construida, porque el loop depende de él (antes estaba en la Fase 2).
@@ -71,4 +79,3 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 ## Preguntas abiertas
 
 - Loop del equipo: en qué fase entra y cómo se activa sin romper el R6 (por ejemplo, que la persona lo pida por su cuenta). Se ubica al revisar el roadmap.
-- Tope de horas por local que llega al "Aha!": se fija antes del piloto.

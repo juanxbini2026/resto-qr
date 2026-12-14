@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** resolver lo que dejó el revisor del M7: los eventos que faltan (reactivación y recuperación), los KPIs que se pisan, el "Aha!", el paso 4 y el riesgo propio de Instagram. Después, el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** cierre de coherencia y detalles técnicos (abandono antes de cargar, muestras chicas), después el PDF de la pre-entrega 7 y el revisor de entregas. Subirla el viernes 18 (vence el sábado 19 a las 13:00).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -110,7 +110,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | Funnel del local en 7 pasos: adquisición hasta la cuenta creada, alta asistida, y el "Aha!" del dueño en su primer resumen con un anticipado. Cuello esperado: marcar en pleno servicio |
 | [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | 8 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star |
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: el cuello natural es preparar el local (valor), que absorbe el alta asistida; en el piloto se espera en el primer anticipado (interacción). Umbral: 3 de 4 locales en la primera semana completa |
-| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa con prospección por Instagram. Riesgo: depende de las horas de Juan. Loop del MVP: referido con un mes gratis desde el resumen semanal |
+| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa con prospección por Instagram. Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal |
 
 ### M8 · Comunicación · 0 % · leer
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
