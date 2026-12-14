@@ -61,13 +61,15 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 
 ### H8 · Resumen del dueño
 - **Feliz.** **Dado** que terminó la semana (de lunes a domingo), **cuando** llega el lunes, **entonces** recibo un mail y veo en el panel "Esta semana tu carta evitó N 'no hay' de M agotados" **y** el porcentaje de la semana anterior para comparar.
-- **Feliz (referido).** **Dado** que mi resumen tiene al menos un agotado anticipado, **cuando** toco "Invitar a otro local", **entonces** obtengo un link para compartir. **Y** si ese local crea su cuenta con el link, queda guardado quién lo recomendó (`referido_por`) **y** yo sumo un mes gratis.
+- **Feliz (referido).** **Dado** que mi resumen tiene al menos un agotado anticipado, **cuando** toco "Invitar a otro local", **entonces** obtengo un link para compartir que abre un WhatsApp a Juan con el mensaje "Me recomendó <mi local>". **Y** si Juan instala ese local, al crear su cuenta carga quién lo recomendó (`referido_por`) **y** yo sumo un mes gratis, que Juan descuenta en el cobro. En el MVP no hay alta ni cobro por cuenta propia (Fase 3).
 - **Borde (vacío).** **Dado** que en la semana no se marcó ningún agotado, **cuando** llega el lunes, **entonces** veo "Esta semana no se marcaron agotados" con un recordatorio de cómo marcarlos, **y** no aparece la invitación: sin valor no se pide la recomendación.
 - **Borde.** **Dado** que más de 1 de cada 5 agotados quedó "sin dato", **cuando** veo el resumen, **entonces** aparece "El número puede estar incompleto: hubo agotados sin respuesta".
 - **Borde.** **Dado** que el local empezó a usar Resto QR a mitad de semana, **cuando** llega su primer resumen, **entonces** dice "Semana parcial: desde el jueves".
 - **Borde.** **Dado** que soy el dueño, **cuando** miro el resumen, **entonces** veo solo los totales del local, sin quién ni qué puesto marcó cada agotado ([R6](06-requisitos-no-funcionales.md)).
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** el referido se ajusta al MVP: el link avisa a Juan por WhatsApp, Juan instala el local y carga `referido_por`, y el mes gratis se descuenta en el cobro manual. Antes decía que el otro local "crea su cuenta", que es el alta por cuenta propia de la Fase 3.
 
 - **14 dic 2026 (M7):** Juan aprueba los 6 escenarios de la H8: mail de los lunes más el panel, invitación solo si hubo al menos un anticipado, aviso de dato incompleto, semana parcial y solo totales.
 

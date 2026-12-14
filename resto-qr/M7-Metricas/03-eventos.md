@@ -19,7 +19,7 @@ actualizado: 2026-12-12
 
 | Evento | Qué guarda | Alimenta |
 |---|---|---|
-| `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay) | [Funnel](02-funnel.md) paso 3 · [loop de referidos](05-loops-adquisicion.md) |
+| `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay; lo carga Juan al instalar) | [Funnel](02-funnel.md) paso 3 · [loop de referidos](05-loops-adquisicion.md) |
 | `qr_impreso` | local, fecha | Funnel paso 4 |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
 | `carta_abierta` | local, hora, tiempo de carga, tipo de conexión, interno sí/no | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
@@ -50,7 +50,7 @@ actualizado: 2026-12-12
 ### Cómo se miden R1 y R2
 
 - **Ventana:** semanal (lunes a domingo), sumando todos los locales.
-- **Percentil 95:** se ordenan los tiempos de la semana de menor a mayor y se toma el valor que deja abajo al 95%. Con 200 escaneos, es el número 190. Si ese valor es de 3 s o menos, R1 se cumple; si es de 5 s o menos, R2 se cumple.
+- **Percentil 95:** se ordenan los tiempos de la semana de menor a mayor y se toma el valor que deja abajo al 95%. Con 200 escaneos, es el número 190. Se calcula por separado para cada requisito: R1 se cumple si el percentil 95 de los tiempos de carga es de 3 s o menos; R2, si el percentil 95 de los tiempos de propagación es de 5 s o menos.
 - **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. Se guarda en `carta_abierta`. Se segmenta por tipo de conexión.
 - **R2 (cambio ≤ 5 s):** la carta abierta recibe el cambio con la hora del servidor en que se guardó, y avisa al servidor cuando lo muestra. Las dos horas son del servidor, así que no importa si el reloj del celular está mal. Se guarda en `cambio_visto`.
 - **Tráfico interno:** los escaneos desde un dispositivo con un acceso del panel abierto se marcan como internos y no cuentan (U3: limpiar el tráfico interno).

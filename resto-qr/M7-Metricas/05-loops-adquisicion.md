@@ -42,11 +42,12 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 |---|---|
 | Input | El dueño recibe su resumen de la semana: "esta semana tu carta evitó 12 'no hay'". Es su "Aha!" hecho número |
 | Acción | Debajo del resumen: "¿Conocés otro local con carta que cambia? Si se suma, tenés un mes gratis" |
-| Output | Un local nuevo llega recomendado por un par, sin que Juan lo busque |
+| Output | El link abre un WhatsApp a Juan ("Me recomendó <local>"): un local nuevo llega recomendado por un par, sin que Juan lo busque. Entra al [funnel](02-funnel.md) directo en el paso 2 (la demo) |
 | Reinversión | El local nuevo llega al "Aha!", recibe su resumen y el ciclo sigue |
 
 - **El resumen es parte del MVP** (desde el 12 dic 2026): se construye, no se manda a mano.
 - **Por qué:** sale después del valor (no es un botón de "compartir" suelto), se apoya en la confianza entre dueños (barrio, proveedores, empleados) y ataca el riesgo del canal: que todo dependa de las horas de Juan.
+- **Cómo encaja en el MVP:** no hay alta ni cobro por cuenta propia (Fase 3). Juan instala el local recomendado, carga `referido_por` al crear la cuenta y descuenta el mes gratis en el cobro, que lleva en su planilla.
 - **Cómo se mide:** `cuenta_creada` guarda `referido_por` ([eventos](03-eventos.md)). Métrica: locales nuevos por referido / locales activos, por mes.
 - **Si no hay retención, se frena:** el loop solo arranca en locales que llegaron al "Aha!".
 

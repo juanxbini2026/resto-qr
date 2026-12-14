@@ -3,7 +3,7 @@ concepto: alcance
 modulo: M6
 estado: ok
 resumen: "MVP: 8 funcionalidades en 4 bloques (preparar el local, la carta del comensal, el pase del equipo y el resumen del dueño)"
-actualizado: 2026-12-11
+actualizado: 2026-12-14
 ---
 
 # Alcance

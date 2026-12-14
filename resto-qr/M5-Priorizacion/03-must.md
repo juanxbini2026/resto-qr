@@ -3,7 +3,7 @@ concepto: must
 modulo: M5
 estado: ok
 resumen: "MVP: 8 de 12 funcionalidades, 5,5 de 11,75 semanas (47% del esfuerzo). El resumen del dueño entra el 12 dic por el loop"
-actualizado: 2026-12-07
+actualizado: 2026-12-14
 ---
 
 # Must (≤ 60 %)

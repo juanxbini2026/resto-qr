@@ -85,7 +85,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: la carta dice la verdad en el piloto · Next: el pase llega a todos · Later: de 2 a 10 o más locales |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | 12 funcionalidades con puesto RICE y prioridad final separados; las 8 del MVP cumplen la Definition of Ready |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR del local bloquean al MVP; el motivo bloquea al resumen; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 5,5 el MVP (con el resumen del dueño) |
 
 ### M6 · Definición · 100 % · leer
 ¿Qué se construye exactamente? → entrega: La spec para construir

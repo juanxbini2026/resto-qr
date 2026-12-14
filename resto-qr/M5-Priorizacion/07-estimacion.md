@@ -2,8 +2,8 @@
 concepto: estimacion
 modulo: M5
 estado: ok
-resumen: "Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP"
-actualizado: 2026-12-07
+resumen: "Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 5,5 el MVP (con el resumen del dueño)"
+actualizado: 2026-12-14
 ---
 
 # Estimación

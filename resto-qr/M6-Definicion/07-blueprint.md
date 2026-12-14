@@ -15,7 +15,7 @@ actualizado: 2026-12-14
 
 ## Desarrollo
 
-Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso borde de los [criterios Gherkin](05-criterios-gherkin.md) aparece como un camino.
+Cuatro flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso borde de los [criterios Gherkin](05-criterios-gherkin.md) aparece como un camino.
 
 ### Flujo A · El comensal mira la carta (H4)
 1. Entrada: se sienta y escanea el QR de la mesa.
@@ -51,10 +51,10 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 4. ¿Más de 1 de cada 5 quedó "sin dato"? Sí → suma el aviso "El número puede estar incompleto".
 5. ¿Es la primera semana del local? Sí → "Semana parcial: desde el <día>".
 6. Manda el mail del lunes y deja el resumen en el panel (solo totales).
-7. ¿Hubo al menos un anticipado? Sí → muestra "Invitar a otro local" → el dueño comparte el link → si el otro local crea su cuenta, se guarda `referido_por` y se suma un mes gratis.
+7. ¿Hubo al menos un anticipado? Sí → muestra "Invitar a otro local" → el dueño comparte el link (abre un WhatsApp a Juan: "Me recomendó <local>") → si Juan instala el local, carga `referido_por` al crear la cuenta y descuenta el mes gratis en el cobro.
 8. **ÉXITO:** el dueño vio su número (y, si quiso, invitó a otro local).
 
-**Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 2 vacíos dibujados (carta sin platos y panel sin platos; la categoría vacía es una regla dentro del paso 5 del flujo A) y 1 carga. Las 7 historias tienen su camino en algún flujo.
+**Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 3 vacíos dibujados (carta sin platos, panel sin platos y semana sin agotados; la categoría vacía es una regla dentro del paso 5 del flujo A) y 1 carga. Las 8 historias tienen su camino en algún flujo.
 
 ## Decisión
 
@@ -72,4 +72,6 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 - Capturas para el PDF: `entregas/pre-entrega-6/img/` (carpeta del curso, fuera de este repo).
 
 ## Preguntas abiertas
+
+- **14 dic 2026:** en el tablero, el rombo "¿El otro local crea su cuenta?" del flujo D tiene que pasar a "¿Juan instala el local recomendado?". El conector de Figma está en el límite del plan; se cambia a mano o cuando se renueve.
 

@@ -3,7 +3,7 @@ concepto: fuera
 modulo: M6
 estado: ok
 resumen: "Fuera: Quedan pocos, vista de faltantes, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión"
-actualizado: 2026-12-09
+actualizado: 2026-12-14
 ---
 
 # Fuera de alcance
