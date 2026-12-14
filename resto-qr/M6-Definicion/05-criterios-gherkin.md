@@ -42,7 +42,7 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 ### H5 · Confirmar la carta al llegar
 - **Feliz (ver).** **Dado** que soy el primer puesto que entra al panel en el día, **cuando** entro, **entonces** veo todos los platos con su estado del último servicio.
 - **Feliz (confirmar).** **Dado** que estoy en la pantalla de confirmación, **cuando** desmarco los que hoy no hay y toco "Confirmar", **entonces** la carta queda publicada **y** se registra la hora de confirmación (KR 3). **Y** los platos desmarcados no cuentan como agotados para la North Star: el comensal nunca los vio.
-- **Borde (recuperar la North Star).** **Dado** que estoy confirmando la carta, **cuando** el panel pregunta "¿Ayer hubo algún 'no hay' sin marcar?" y respondo cuántos, **entonces** se suman como agotados no anticipados del día anterior. Si respondo "no" o la salteo, no se suma nada.
+- **Borde (recuperar la North Star).** **Dado** que estoy confirmando la carta, **cuando** el panel pregunta "¿Ayer hubo algún 'no hay' sin marcar?" y respondo cuántos, **entonces** se suman como agotados no anticipados del día anterior. Si respondo "ninguno", no se suma nada. **Y** si la salteo, se registra como salteada: ese día queda "sin dato" para medir si el equipo marca a tiempo.
 - **Borde.** **Dado** que es el primer día del local, **cuando** entro a confirmar, **entonces** todos los platos aparecen como disponibles.
 - **Borde.** **Dado** que nadie confirmó la carta todavía, **cuando** un comensal escanea el QR, **entonces** ve la carta con el estado del último servicio **y** ese día cuenta como "no confirmado a tiempo" para el KR 3.
 - **Borde (qué es un día).** **Dado** que el local cierra a las 2 de la mañana, **cuando** alguien escanea a la 1:30, **entonces** cuenta para el día de servicio que empezó la tarde anterior (el día de servicio termina a las 6 de la mañana). **Y** un día sin escaneos no cuenta para el KR 3, ni a favor ni en contra.
@@ -68,6 +68,8 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 - **Borde.** **Dado** que soy el dueño, **cuando** miro el resumen, **entonces** veo solo los totales del local, sin quién ni qué puesto marcó cada agotado ([R6](06-requisitos-no-funcionales.md)).
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** en la H5, saltear la pregunta del día siguiente se registra como "salteada" (no como "ninguno").
 
 - **14 dic 2026 (revisión del M7):** el texto del resumen pasa a "avisó a tiempo N de M agotados", que es lo que se mide.
 

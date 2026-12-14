@@ -2,7 +2,7 @@
 concepto: eventos
 modulo: M7
 estado: ok
-resumen: "6 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star"
+resumen: "8 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star"
 actualizado: 2026-12-12
 ---
 
@@ -15,7 +15,7 @@ actualizado: 2026-12-12
 
 ## Desarrollo
 
-### Los 6 eventos
+### Los 8 eventos
 
 | Evento | Qué guarda | Alimenta |
 |---|---|---|
@@ -23,7 +23,9 @@ actualizado: 2026-12-12
 | `qr_impreso` | local, fecha | Funnel paso 4 |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
 | `carta_abierta` | local, hora, tiempo de carga, origen (QR u otro) | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
-| `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato), origen (en el servicio o recuperado al día siguiente) | **North Star** · funnel paso 7 · KPI 2 · KR 1 |
+| `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato) | **North Star** · funnel paso 7 · KPI 2 · KR 1 |
+| `plato_reactivado` | local, puesto, plato, hora | Exclusión de la North Star: un agotado reactivado dentro del minuto fue un toque por error |
+| `no_hay_recuperado` | local, fecha del servicio, respuesta (cuántos, ninguno o salteada) | North Star (los recuperados cuentan como no anticipados) · KPI 2 |
 | `cambio_visto` | local, plato, hora del servidor al guardar, hora del servidor al recibirlo la carta abierta | **R2** |
 
 - **Fuera del producto:** los pasos 1 y 2 del funnel (contacto y demo) y el pago del KR 2 van en la planilla de Juan, porque en el MVP la venta y el cobro los hace él.
@@ -43,7 +45,7 @@ actualizado: 2026-12-12
 | Ventana | Semanal, de lunes a domingo |
 | Agregación | Sumada entre locales (total de anticipados / total de agotados), no promedio de porcentajes |
 | Exclusiones | Agotado "sin exposición": nadie abrió la carta después de marcarlo ese día · plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
-| Recuperación | Los "no hay" sin marcar que se registran al día siguiente entran con origen "recuperado" y cuentan como no anticipados |
+| Recuperación | Los "no hay" sin marcar que se informan al día siguiente (`no_hay_recuperado`) se suman como no anticipados. Si la pregunta se salteó, ese día queda "sin dato" para el KPI 2 |
 | Quién la mira | Juan, cada lunes, por local y en total. El dueño ve el total semanal de su local |
 | Señal de alerta | Que las respuestas "sin dato" pasen de 1 de cada 5: la North Star deja de ser confiable |
 
@@ -56,6 +58,8 @@ actualizado: 2026-12-12
 - **Tráfico interno** (U3: limpiar el tráfico interno): el QR impreso lleva un enlace con una marca propia (`…/carta?origen=qr`). Solo cuenta como comensal la apertura con esa marca; el botón "Ver mi carta" del panel, un link copiado o una prueba en la instalación quedan como origen "otro" y no cuentan.
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** se suman `plato_reactivado` (para excluir los toques por error) y `no_hay_recuperado` (la respuesta del día siguiente no tiene plato ni puesto, y si se saltea queda "sin dato" en vez de dar 100% en el KPI 2). `plato_agotado` deja el campo "origen". Límite declarado: los recuperados no tienen puesto, así que el KPI 2 por puesto solo ve lo marcado en el servicio.
 
 - **14 dic 2026 (revisión del M7):** Juan propone usar la marca del enlace del QR para saber que la apertura vino de un escaneo. `carta_abierta` cambia "interno sí/no" y "tipo de conexión" por "origen (QR u otro)". El requisito de carga se mide en el piloto sobre todas las aperturas desde el QR y el "con 4G" se prueba antes del lanzamiento.
 
