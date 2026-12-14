@@ -22,7 +22,7 @@ actualizado: 2026-12-14
 - 8 de 12 funcionalidades, pero **6 de 12,25 semanas: 49% del esfuerzo** (≤ 60%).
 - **"Quedan pocos" queda afuera** aunque está en Alta: ningún KR del primer trimestre la mide. Entra en la Fase 2 si el test de usabilidad muestra que el aviso se entiende.
 - **El resumen entra aunque su RICE es bajo (5,3, recalculado el 14 dic):** en el M7 pasó a ser el disparador del [loop de referidos](../M7-Metricas/05-loops-adquisicion.md), que es crecimiento, justo lo que RICE no valora. Es una excepción declarada, no un resultado del score.
-- **Por qué construido y no a mano:** el riesgo del canal es que todo dependa de las horas de Juan. Un reporte a mano suma horas por local cada semana y deja el loop atado a que Juan se acuerde de mandarlo. El resumen automático lo saca de ese circuito desde el primer local.
+- **Por qué construido y no a mano:** el riesgo del modelo de venta es que todo dependa de las horas de Juan. Un reporte a mano suma horas por local cada semana y deja el loop atado a que Juan se acuerde de mandarlo. El resumen automático lo saca de ese circuito desde el primer local.
 - El MVP igual cumple el pilar 2: el comensal solo ve lo disponible desde la Fase 1.
 
 ## Decisión
