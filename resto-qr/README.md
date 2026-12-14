@@ -72,7 +72,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Inputs](M4-Estrategia/05-inputs.md) | ✅ definido | Puestos que saben qué hay con acceso activo · días con la carta confirmada antes del primer comensal |
 | [Objetivo (O)](M4-Estrategia/06-objetivo.md) | ✅ definido | Que los primeros locales incorporen la rutina del pase, para que sus comensales pidan con confianza |
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | KR1 de 0 a 80% de puestos activos por semana · KR2 de 0 a 2 locales pagando · KR3 de 0 a 80% de días con la carta confirmada |
-| [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | KPIs: carta en 3 s o menos (comensal) · agotados marcados en el servicio (equipo) · locales activos en la semana 4 (dueño). Guardia: "quedan pocos" en menos de 1 de cada 5 platos |
+| [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | KPIs: agotados que algún comensal vio · agotados marcados en el servicio · locales activos cada semana. Guardias: carga en 3 s, 2 toques, quedan pocos |
 
 ### M5 · Priorización · 100 %
 ¿Qué va primero? → entrega: Must y su orden
@@ -106,7 +106,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [AARRR](M7-Metricas/01-aarrr.md) | ✅ definido | Adquisición: contacto a cuenta creada · Activación: hasta el primer agotado anticipado · Retención: semana 4 · Revenue: paga tras 30 días · Referidos: un mes gratis desde el resumen semanal |
+| [AARRR](M7-Metricas/01-aarrr.md) | ✅ definido | Adquisición: contacto a cuenta creada · Activación: hasta el primer agotado anticipado · Retención: locales activos cada semana · Revenue: paga tras 30 días · Referidos: un mes gratis desde el resumen semanal |
 | [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | Funnel del local en 7 pasos: adquisición hasta la cuenta creada, activación hasta el "Aha!" (el primer agotado anticipado). Cuello probable: preparar el local |
 | [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | 8 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star |
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: el cuello natural es preparar el local (valor), que Juan absorbe en la instalación; en el piloto se espera en el "Aha!" (interacción). Umbral: 3 de 4 locales en la primera semana |

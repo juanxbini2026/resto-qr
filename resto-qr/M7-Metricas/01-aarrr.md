@@ -2,7 +2,7 @@
 concepto: aarrr
 modulo: M7
 estado: ok
-resumen: "Adquisición: contacto a cuenta creada · Activación: hasta el primer agotado anticipado · Retención: semana 4 · Revenue: paga tras 30 días · Referidos: un mes gratis desde el resumen semanal"
+resumen: "Adquisición: contacto a cuenta creada · Activación: hasta el primer agotado anticipado · Retención: locales activos cada semana · Revenue: paga tras 30 días · Referidos: un mes gratis desde el resumen semanal"
 actualizado: 2026-12-12
 ---
 
@@ -21,7 +21,7 @@ Las 5 etapas aplicadas al local, con la métrica que ya se decidió para cada un
 |---|---|---|---|
 | **Adquisición** | ¿Cómo nos encuentran? | Contacto directo de Juan, demo y prueba gratis | Locales contactados que crean la cuenta ([funnel](02-funnel.md), pasos 1 a 3) |
 | **Activación** | ¿Viven el valor? | Local preparado, carta confirmada, primer escaneo y **primer agotado anticipado** ("Aha!") | Locales que llegan al "Aha!" ([funnel](02-funnel.md), pasos 4 a 7) · [KPI 1 y KPI 2](../M4-Estrategia/08-kpi-guardias.md) · [KR 1 y KR 3](../M4-Estrategia/07-key-results.md) |
-| **Retención** | ¿Vuelven? | Siguen confirmando la carta | [KPI 3](../M4-Estrategia/08-kpi-guardias.md): locales activos en la semana 4, por cohorte |
+| **Retención** | ¿Vuelven? | Siguen confirmando la carta | [KPI 3](../M4-Estrategia/08-kpi-guardias.md): locales activos cada semana (carta confirmada al menos 4 días), por grupo de alta |
 | **Revenue** | ¿Capturamos valor? | Pagan la suscripción después de la prueba | [KR 2](../M4-Estrategia/07-key-results.md): de 0 a 2 locales pagando |
 | **Referidos** | ¿Traen a otros? | Un dueño recomienda a otro desde su resumen semanal, con un mes gratis | Locales nuevos por referido / locales activos ([loops](05-loops-adquisicion.md)) |
 

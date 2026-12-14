@@ -27,7 +27,7 @@ actualizado: 2026-12-12
 | 6 | Activación | Primer comensal que escanea | Primer escaneo | — |
 | 7 | **"Aha!"** | **Primer agotado anticipado**: un plato marcado en pleno servicio que nadie había pedido y que después vio algún comensal en la carta (requiere el paso 6) | Agotado con "¿Alguien ya lo había pedido?" → No | 2 toques |
 
-**Después del "Aha!":** retención (el [KPI 3](../M4-Estrategia/08-kpi-guardias.md): sigue confirmando la carta en la semana 4) y revenue (el [KR 2](../M4-Estrategia/07-key-results.md): paga después de los 30 días).
+**Después del "Aha!":** retención (el [KPI 3](../M4-Estrategia/08-kpi-guardias.md): sigue activo cada semana) y revenue (el [KR 2](../M4-Estrategia/07-key-results.md): paga después de los 30 días).
 
 - **Dónde corta la adquisición:** en el paso 3, la cuenta creada. Desde ahí todo pasa dentro del producto y lo registra el producto.
 - **Por qué este "Aha!":** cargar la carta o recibir escaneos es actividad, no valor. El valor es un agotado avisado a tiempo, que algún comensal vio, lo mismo que cuenta la [North Star](../M4-Estrategia/04-north-star.md). El "Aha!" del local es su primer anticipado.

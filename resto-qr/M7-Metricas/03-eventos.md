@@ -22,7 +22,7 @@ actualizado: 2026-12-12
 | `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay; lo carga Juan al instalar) | [Funnel](02-funnel.md) paso 3 · [loop de referidos](05-loops-adquisicion.md) |
 | `qr_impreso` | local, fecha | Funnel paso 4 |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
-| `carta_abierta` | local, hora, tiempo de carga, origen (QR u otro) | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
+| `carta_abierta` | local, hora, tiempo de carga, origen (QR u otro) | Funnel paso 6 · KPI 1 · guardia de carga (**R1**) · KR 3 (primer escaneo del día) |
 | `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato) | **North Star** · funnel paso 7 · KPI 2 · KR 1 |
 | `plato_reactivado` | local, puesto, plato, hora | Exclusión de la North Star: un agotado reactivado dentro del minuto fue un toque por error |
 | `no_hay_recuperado` | local, fecha del servicio, respuesta (cuántos, ninguno o salteada) | North Star (los recuperados cuentan como no anticipados) · KPI 2 |

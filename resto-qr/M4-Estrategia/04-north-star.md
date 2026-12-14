@@ -29,7 +29,7 @@ actualizado: 2026-12-11
 
 ## Decisión
 
-- **14 dic 2026 (revisión del M7):** un agotado solo cuenta como anticipado si después de marcarlo algún comensal abrió la carta ese día; si no, queda "sin exposición" y sale del cálculo. Así la North Star no sube sola un día sin comensales, y la velocidad de la carta (KPI 1) tiene un camino real hacia ella. Se calcula con `carta_abierta`, sin evento nuevo.
+- **14 dic 2026 (revisión del M7):** un agotado solo cuenta como anticipado si después de marcarlo algún comensal abrió la carta ese día; si no, queda "sin exposición" y sale del cálculo. Así la North Star no sube sola un día sin comensales, y la exposición (KPI 1) y la velocidad de la carta (guardia) tienen un camino real hacia ella. Se calcula con `carta_abierta`, sin evento nuevo.
 
 - **11 dic 2026 (M6):** un plato desmarcado al confirmar la carta del día no cuenta como agotado (el comensal nunca lo vio). Mientras "Quedan pocos" no exista (Fase 2), ningún agotado cuenta como anticipado sin preguntar.
 
