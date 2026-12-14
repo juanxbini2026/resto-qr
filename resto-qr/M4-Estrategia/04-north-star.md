@@ -17,7 +17,7 @@ actualizado: 2026-12-11
 
 **North Star: % de agotados anticipados.** De todos los platos que se agotan en la semana, cuántos se enteró el comensal antes de pedirlos.
 
-- **Solo cuenta lo que alguien pudo ver** (desde el 14 dic 2026): un agotado cuenta como anticipado si nadie lo había pedido **y** después de marcarlo hubo al menos un escaneo de la carta ese día (sin tráfico interno). Si nadie abrió la carta después, queda "sin exposición" y no entra al cálculo.
+- **Solo cuenta lo que alguien pudo ver** (desde el 14 dic 2026): un agotado cuenta como anticipado si nadie lo había pedido **y** después de marcarlo hubo al menos una apertura de la carta desde el QR ese día (las pruebas del local no cuentan). Si nadie abrió la carta después, queda "sin exposición" y no entra al cálculo.
 - **Fórmula:** anticipados / (anticipados + no anticipados), por semana, sin los "sin exposición". Se suma entre locales (total de anticipados / total de agotados), para que un local con un solo agotado no mueva el promedio.
 - **Cómo se mide:** Resto QR no ve los pedidos. Al desactivar un plato **sin** aviso previo, quien lo desactiva responde con un toque "¿Alguien ya lo había pedido?": no (anticipado) o sí (no anticipado). Hasta el 11 dic la pregunta era "¿Se agotó, o ya se rechazó un pedido?", y se cambió porque "se agotó" es verdad en los dos casos. Si el plato estaba en "Quedan pocos", cuenta como anticipado sin preguntar nada, porque el comensal estaba avisado.
 - **Registro sin culpables:** guarda qué *puesto* marcó (el KR 1 lo necesita) pero no la persona, y el dueño ve solo totales semanales, para que se marque con sinceridad.

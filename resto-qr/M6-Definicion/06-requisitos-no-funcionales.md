@@ -17,7 +17,7 @@ actualizado: 2026-12-11
 
 | # | Tipo | Requisito medible | Por qué | Se ata a |
 |---|---|---|---|---|
-| R1 | Rendimiento | La carta del comensal abre en **3 segundos o menos** con 4G, en el 95% de los escaneos | Si tarda, el comensal le pide la carta al mozo y el QR pierde | H4 · riesgo "que el comensal no escanee" |
+| R1 | Rendimiento | La carta del comensal abre en **3 segundos o menos** con 4G, en el 95% de los escaneos (en el piloto se mide sobre todas las aperturas desde el QR; el 4G se prueba antes del lanzamiento) | Si tarda, el comensal le pide la carta al mozo y el QR pierde | H4 · riesgo "que el comensal no escanee" |
 | R2 | Tiempo real | Un cambio de disponibilidad (sacar o reactivar un plato) se ve en la carta en **5 segundos o menos**, en el 95% de los casos | Es la promesa del producto: lo que ves es lo que hay | H6 · pilar 2 |
 | R3 | Uso en pleno servicio | Sacar un plato lleva **2 toques como máximo** desde la pantalla principal del panel, contando la pregunta del motivo | El cocinero no deja lo que está haciendo | H6, H7 · pilar 1 |
 | R4 | Trabajo sin conexión | Sin conexión, el panel guarda el cambio, **reintenta cada 10 segundos** y avisa "revisá la conexión" si pasa **1 minuto** sin guardar | En las cocinas la señal es mala | Borde de la H6 |
@@ -28,6 +28,8 @@ actualizado: 2026-12-11
 **Fuera a propósito:** la disponibilidad del servicio ("99,5% del tiempo en horario de servicio"). Es real, pero no se puede medir con honestidad en un piloto de 2 a 4 locales sin monitoreo.
 
 ## Decisión
+
+- **14 dic 2026 (M7):** cómo se verifica el R1: en el piloto, percentil 95 de todas las aperturas desde el QR, sin separar por red; la condición "con 4G" se prueba antes del lanzamiento simulando una conexión lenta.
 
 - **11 dic 2026 (revisión del gate):** el R5 se parte en seguridad (R5) y privacidad (R6); accesibilidad pasa a R7. El R2 rige también para reactivar.
 

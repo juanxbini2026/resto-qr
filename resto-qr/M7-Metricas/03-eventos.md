@@ -22,7 +22,7 @@ actualizado: 2026-12-12
 | `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay; lo carga Juan al instalar) | [Funnel](02-funnel.md) paso 3 · [loop de referidos](05-loops-adquisicion.md) |
 | `qr_impreso` | local, fecha | Funnel paso 4 |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 5 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
-| `carta_abierta` | local, hora, tiempo de carga, tipo de conexión, interno sí/no | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
+| `carta_abierta` | local, hora, tiempo de carga, origen (QR u otro) | Funnel paso 6 · KPI 1 · **R1** · KR 3 (primer escaneo del día) |
 | `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato), origen (en el servicio o recuperado al día siguiente) | **North Star** · funnel paso 7 · KPI 2 · KR 1 |
 | `cambio_visto` | local, plato, hora del servidor al guardar, hora del servidor al recibirlo la carta abierta | **R2** |
 
@@ -30,7 +30,7 @@ actualizado: 2026-12-12
 - **Sin datos personales** ([R6](../M6-Definicion/06-requisitos-no-funcionales.md)): ningún evento guarda quién es el comensal ni qué persona del equipo marcó; solo el puesto.
 - **Qué número sale de cada evento:**
   - **KR 1:** puestos con al menos un `carta_confirmada` o `plato_agotado` en la semana / puestos declarados.
-  - **KR 3:** días en que el primer `carta_confirmada` es anterior al primer `carta_abierta` (no interno) / días con escaneos.
+  - **KR 3:** días en que el primer `carta_confirmada` es anterior al primer `carta_abierta` con origen QR / días con escaneos.
   - **KPI 1, 2 y 3:** con las fórmulas de [KPI / guardias](../M4-Estrategia/08-kpi-guardias.md).
 
 ### Ficha operativa de la North Star
@@ -38,7 +38,7 @@ actualizado: 2026-12-12
 | Campo | Valor |
 |---|---|
 | Nombre | % de agotados anticipados |
-| Fórmula | `plato_agotado` "anticipado" con al menos un `carta_abierta` (no interno) posterior en el mismo día / (anticipados + no anticipados) |
+| Fórmula | `plato_agotado` "anticipado" con al menos un `carta_abierta` con origen QR posterior en el mismo día / (anticipados + no anticipados) |
 | Evento | `plato_agotado` |
 | Ventana | Semanal, de lunes a domingo |
 | Agregación | Sumada entre locales (total de anticipados / total de agotados), no promedio de porcentajes |
@@ -51,11 +51,13 @@ actualizado: 2026-12-12
 
 - **Ventana:** semanal (lunes a domingo), sumando todos los locales.
 - **Percentil 95:** se ordenan los tiempos de la semana de menor a mayor y se toma el valor que deja abajo al 95%. Con 200 escaneos, es el número 190. Se calcula por separado para cada requisito: R1 se cumple si el percentil 95 de los tiempos de carga es de 3 s o menos; R2, si el percentil 95 de los tiempos de propagación es de 5 s o menos.
-- **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. Se guarda en `carta_abierta`. Se segmenta por tipo de conexión.
+- **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. Se guarda en `carta_abierta` y se mide sobre todas las aperturas con origen QR, sin separar por red (el navegador del iPhone no informa el tipo de conexión). El "con 4G" del requisito se verifica antes del lanzamiento, simulando una conexión 4G lenta en el navegador.
 - **R2 (cambio ≤ 5 s):** la carta abierta recibe el cambio con la hora del servidor en que se guardó, y avisa al servidor cuando lo muestra. Las dos horas son del servidor, así que no importa si el reloj del celular está mal. Se guarda en `cambio_visto`.
-- **Tráfico interno:** los escaneos desde un dispositivo con un acceso del panel abierto se marcan como internos y no cuentan (U3: limpiar el tráfico interno).
+- **Tráfico interno** (U3: limpiar el tráfico interno): el QR impreso lleva un enlace con una marca propia (`…/carta?origen=qr`). Solo cuenta como comensal la apertura con esa marca; el botón "Ver mi carta" del panel, un link copiado o una prueba en la instalación quedan como origen "otro" y no cuentan.
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** Juan propone usar la marca del enlace del QR para saber que la apertura vino de un escaneo. `carta_abierta` cambia "interno sí/no" y "tipo de conexión" por "origen (QR u otro)". El requisito de carga se mide en el piloto sobre todas las aperturas desde el QR y el "con 4G" se prueba antes del lanzamiento.
 
 - **14 dic 2026 (revisión del M7):** la ficha suma la condición de exposición: un anticipado cuenta solo si después hubo un escaneo no interno ese día.
 

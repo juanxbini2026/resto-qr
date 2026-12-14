@@ -24,7 +24,7 @@ actualizado: 2026-12-12
 | 3 | Retención · dueño (local) | **% de locales que siguen confirmando la carta en la semana 4** | locales de la cohorte con al menos un día con la carta confirmada en su semana 4 / locales de la cohorte | Un local que deja de usarla deja de producir anticipados. Anticipa el KR 2 (pagar después de 30 días) | Problema de valor: entrevistar a los locales que se quedaron y a los que se fueron, y comparar |
 
 - Los tres se calculan con eventos que el producto ya registra; no hace falta ver los pedidos. Qué evento alimenta cada uno va en [Eventos](../M7-Metricas/03-eventos.md).
-- **Segmentar antes de concluir:** el KPI 1 por tipo de conexión del comensal; el KPI 2 por puesto (cocina, barra, mostrador, salón); el KPI 3 por cohorte de alta.
+- **Segmentar antes de concluir:** el KPI 1 por local; el KPI 2 por puesto (cocina, barra, mostrador, salón); el KPI 3 por cohorte de alta.
 
 **Guardias** (lo que no se puede romper mientras sube la North Star):
 - "Quedan pocos" en menos de 1 de cada 5 platos a la vez. Si se usa de más, el comensal vuelve a preguntar por todo.
