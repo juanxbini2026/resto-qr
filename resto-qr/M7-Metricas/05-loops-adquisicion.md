@@ -2,7 +2,7 @@
 concepto: loops
 modulo: M7
 estado: ok
-resumen: "Canal: venta directa con prospección por Instagram. Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal"
+resumen: "Canal: venta directa a través de Instagram (Juan escribe por mensaje directo). Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal"
 actualizado: 2026-12-14
 ---
 
@@ -15,9 +15,9 @@ actualizado: 2026-12-14
 
 ## Desarrollo
 
-### Canal principal: venta directa, con prospección por Instagram
+### Canal principal: venta directa a través de Instagram
 
-- **Cómo funciona:** se buscan en Instagram los locales que muestran **señales de una carta que cambia**: "plato del día", "menú de la semana", "especiales de hoy", carta nueva de estación, "volvió el…" o "llegó el…". Se les escribe por mensaje directo o se va en persona, y se les muestra la demo con su propia carta. Son los pasos 1 y 2 del [funnel](02-funnel.md).
+- **Cómo funciona:** Instagram es el medio, no el que vende: la venta la hace Juan. Se buscan en Instagram los locales que muestran **señales de una carta que cambia**: "plato del día", "menú de la semana", "especiales de hoy", carta nueva de estación, "volvió el…" o "llegó el…". Juan les escribe por mensaje directo, coordina la demo por ese mismo chat y se la muestra con su propia carta. Son los pasos 1 y 2 del [funnel](02-funnel.md).
 - **Por qué esa señal:** un local con platos que entran y salen tiene el riesgo de que se agoten y una carta impresa que queda vieja enseguida. Es el nicho del producto. Los locales no publican "se terminó el…" (queda mal), pero sí lo que cambia.
 - **Por qué es el más eficiente hoy:**
   - El [objetivo](../M4-Estrategia/06-objetivo.md) pide 5 locales contactados, no miles.
@@ -64,6 +64,8 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 **Consideradas y no elegidas:** la carta del día como historia de Instagram (loop de contenido; pide una funcionalidad nueva) y la marca al pie de la carta del comensal (puede molestarle al dueño y convierte poco).
 
 ## Decisión
+
+- **14 dic 2026:** Juan aclara que el canal es la venta directa hecha a través de Instagram: Instagram es el medio, la venta la hace él. Por eso el riesgo propio del canal es que los mensajes directos no se lean.
 
 - **14 dic 2026 (revisión del M7):** Juan aprueba el riesgo propio del canal (mensajes de Instagram que no se leen, límites por mandar muchos, locales que no publican), con el umbral de 1 de cada 5 respuestas en los primeros 20 mensajes, y el tope de 6 horas por local hasta el "Aha!" como segundo riesgo, del modelo de venta.
 

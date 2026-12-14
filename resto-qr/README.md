@@ -110,7 +110,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | Funnel del local en 7 pasos: adquisición hasta la cuenta creada, alta asistida, y el "Aha!" del dueño en su primer resumen con un anticipado. Cuello esperado: marcar en pleno servicio |
 | [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | 8 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star |
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: el cuello natural es preparar el local (valor), que absorbe el alta asistida; en el piloto se espera en el primer anticipado (interacción). Umbral: 3 de 4 locales en la primera semana completa |
-| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa con prospección por Instagram. Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal |
+| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa a través de Instagram (Juan escribe por mensaje directo). Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal |
 
 ### M8 · Comunicación · 0 % · leer
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
