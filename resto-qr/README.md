@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** dibujar el flujo D (resumen del lunes) en FigJam; después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** el revisor de producto sobre el M7 y el PDF de la pre-entrega 7 (vence el 19 dic). Pendiente chico: acomodar el flujo D en el tablero de FigJam.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -98,7 +98,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | 8 historias, una por funcionalidad del MVP: 4 del dueño (preparar el local y el resumen), 1 del comensal (la carta) y 3 del equipo (el pase) |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 32 escenarios para las 8 historias: camino feliz y casos borde (4 errores, 4 vacíos, 1 carga). Incluye la recuperación de la North Star, el día de servicio y el resumen del dueño |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | 7 requisitos medibles: carta en ≤ 3 s, cambio en ≤ 5 s, sacar un plato en ≤ 2 toques, reintento cada 10 s, baja de acceso en ≤ 1 min, sin datos del comensal, WCAG 2.1 AA |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ✏️ borrador | 4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; falta dibujar el D en FigJam |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✏️ borrador | 4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; el D está dibujado, falta revisar su ubicación en el tablero |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP |
 
 ### M7 · Métricas · 100 % · leer · **acá estamos**
