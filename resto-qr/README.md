@@ -16,15 +16,14 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** cerrar el outcome (guardias y método de la línea base) y alinear el backlog refinado con el M6; dibujar el flujo D en FigJam. Después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** alinear el backlog refinado con el M6 (dos columnas, RICE y prioridad final) y la Definition of Ready; dibujar el flujo D en FigJam. Después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
 - Ajustar la pantalla C3 del prototipo: el plato agotado se oculta.
-- Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**84 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**85 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -49,12 +48,12 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | Cartas QR genéricas, delivery con 30% de comisión y, sobre todo, la carta impresa y preguntarle al mozo |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Una carta que se actualiza en segundos cuando se agota un plato: menos "no hay" para el comensal y para el local |
 
-### M3 · Validación · 83 %
+### M3 · Validación · 92 %
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Menos pedidos rechazados por falta de disponibilidad; el número lo da la North Star, falta la línea base y las guardias |
+| [Outcome](M3-Validacion/01-outcome.md) | ✅ definido | Menos pedidos rechazados por falta de disponibilidad. Número: la North Star; línea base en las 2 primeras semanas del piloto; guardias: quedan pocos y R3 |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ✅ definido | Si la carta QR muestra qué hay, el 70% de los comensales la escanea y pide sin preguntar si hay |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ✅ definido | Que los comensales mayores de 50 no escaneen el QR ni confíen en una carta digital |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ✅ definido | ≥ 70% escanea y entiende → seguir · < 50% → pivotar. Fijado antes de mirar los resultados |
