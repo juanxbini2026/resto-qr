@@ -32,7 +32,7 @@ actualizado: 2026-12-07
 | 11 | Alta y cobro por su cuenta | 3 |
 | 12 | Panel de sucursales | 2 |
 
-**Total:** 11,75 semanas · **MVP:** 4,5 (38%).
+**Total:** 11,75 semanas · **MVP:** 5,5 (47%), con el resumen del dueño desde el 12 dic 2026 (antes 4,5 y 38%).
 
 ## Decisión
 

@@ -1,9 +1,9 @@
 ---
 concepto: blueprint
 modulo: M6
-estado: ok
-resumen: "3 flujos (el comensal, el pase del equipo, preparar el local) con 4 errores, 2 vacíos y 1 carga; dibujados en FigJam"
-actualizado: 2026-12-11
+estado: borrador
+resumen: "4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; falta dibujar el D en FigJam"
+actualizado: 2026-12-14
 ---
 
 # Blueprint
@@ -44,9 +44,21 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 5. **ÉXITO:** el QR queda en las mesas y en el mostrador.
 6. Si un QR se rompe → lo reimprime: es el mismo y sigue funcionando.
 
+### Flujo D · El resumen del lunes (H8; cada semana)
+1. Entrada: termina la semana (domingo a la noche).
+2. ¿Se marcó algún agotado? No → **VACÍO:** "Esta semana no se marcaron agotados" + cómo marcarlos, sin invitación → fin.
+3. Calcula los anticipados sobre los agotados de la semana y la semana anterior para comparar.
+4. ¿Más de 1 de cada 5 quedó "sin dato"? Sí → suma el aviso "El número puede estar incompleto".
+5. ¿Es la primera semana del local? Sí → "Semana parcial: desde el <día>".
+6. Manda el mail del lunes y deja el resumen en el panel (solo totales).
+7. ¿Hubo al menos un anticipado? Sí → muestra "Invitar a otro local" → el dueño comparte el link → si el otro local crea su cuenta, se guarda `referido_por` y se suma un mes gratis.
+8. **ÉXITO:** el dueño vio su número (y, si quiso, invitó a otro local).
+
 **Contra la consigna** (2 errores y 1 carga o vacío como mínimo): 4 errores, 2 vacíos dibujados (carta sin platos y panel sin platos; la categoría vacía es una regla dentro del paso 5 del flujo A) y 1 carga. Las 7 historias tienen su camino en algún flujo.
 
 ## Decisión
+
+- **14 dic 2026 (M7):** se suma el flujo D (resumen del lunes, H8) por escrito. Falta dibujarlo en el tablero de FigJam.
 
 - **11 dic 2026 (revisión de la entrega):** el flujo C pasa a un único QR por local; se redibuja.
 
@@ -60,3 +72,5 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 - Capturas para el PDF: `entregas/pre-entrega-6/img/` (carpeta del curso, fuera de este repo).
 
 ## Preguntas abiertas
+
+- **14 dic 2026:** dibujar el flujo D en el tablero de FigJam.

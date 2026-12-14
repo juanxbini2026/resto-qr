@@ -5,7 +5,7 @@ cliente: ""
 modo: nuevo
 cursado_hasta: m5
 modulo_actual: m7
-actualizado: 2026-12-12
+actualizado: 2026-12-14
 artifact_slug: "01005a2d-3d46-4c3c-8c94-24d78096bf3e"
 artifact_url: "https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF"
 ---
@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** armar el PDF de la pre-entrega 7 desde el M7 y el concepto KPI / guardias (vence el 19 dic). Después, el M8.
+**Próximo paso:** cerrar el outcome (guardias y método de la línea base) y alinear el backlog refinado con el M6; dibujar el flujo D en FigJam. Después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -24,7 +24,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 - Outcome: línea base y guardias.
 
 <!-- indice:inicio -->
-**85 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**84 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -82,24 +82,24 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 |---|---|---|
 | [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 12 funcionalidades, cada una rastreada a una entrega anterior; beneficios y QR de cocina descartados |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | RICE con el alcance en días de servicio de un piloto de 4 locales (104) y el impacto atado a la North Star |
-| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | MVP: 7 de 12 funcionalidades, 4,5 de 11,75 semanas (38% del esfuerzo) |
+| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | MVP: 8 de 12 funcionalidades, 5,5 de 11,75 semanas (47% del esfuerzo). El resumen del dueño entra el 12 dic por el loop |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: la carta dice la verdad en el piloto · Next: el pase llega a todos · Later: de 2 a 10 o más locales |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Backlog Alta / Media / Baja que corta el ranking de RICE; falta el refinamiento (Definition of Ready) |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR de mesa bloquean al MVP; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
 
-### M6 · Definición · 100 % · leer
+### M6 · Definición · 94 % · leer
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✅ definido | Problema: el 92% de los comensales pidió algo que no había. Usuarios: el comensal recibe el valor y el equipo lo produce. Mide: % de agotados anticipados |
-| [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | MVP: 7 funcionalidades en 3 bloques (preparar el local, la carta del comensal y el pase del equipo) |
-| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Quedan pocos, vista de faltantes, resumen del dueño, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión |
-| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | 7 historias, una por funcionalidad del MVP: 3 del dueño (preparar el local), 1 del comensal (la carta) y 3 del equipo (el pase) |
-| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 26 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 3 vacíos, 1 carga). Incluye la recuperación de la North Star y el día de servicio |
+| [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | MVP: 8 funcionalidades en 4 bloques (preparar el local, la carta del comensal, el pase del equipo y el resumen del dueño) |
+| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Quedan pocos, vista de faltantes, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión |
+| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | 8 historias, una por funcionalidad del MVP: 4 del dueño (preparar el local y el resumen), 1 del comensal (la carta) y 3 del equipo (el pase) |
+| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | 32 escenarios para las 8 historias: camino feliz y casos borde (4 errores, 4 vacíos, 1 carga). Incluye la recuperación de la North Star, el día de servicio y el resumen del dueño |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | 7 requisitos medibles: carta en ≤ 3 s, cambio en ≤ 5 s, sacar un plato en ≤ 2 toques, reintento cada 10 s, baja de acceso en ≤ 1 min, sin datos del comensal, WCAG 2.1 AA |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | 3 flujos (el comensal, el pase del equipo, preparar el local) con 4 errores, 2 vacíos y 1 carga; dibujados en FigJam |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✏️ borrador | 4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; falta dibujar el D en FigJam |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP |
 
 ### M7 · Métricas · 100 % · leer · **acá estamos**

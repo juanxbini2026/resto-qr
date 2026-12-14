@@ -2,8 +2,8 @@
 concepto: gherkin
 modulo: M6
 estado: ok
-resumen: "26 escenarios para las 7 historias: camino feliz y casos borde (4 errores, 3 vacíos, 1 carga). Incluye la recuperación de la North Star y el día de servicio"
-actualizado: 2026-12-11
+resumen: "32 escenarios para las 8 historias: camino feliz y casos borde (4 errores, 4 vacíos, 1 carga). Incluye la recuperación de la North Star, el día de servicio y el resumen del dueño"
+actualizado: 2026-12-14
 ---
 
 # Criterios Gherkin
@@ -59,7 +59,17 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 
 **Para el blueprint:** 4 errores (H1, H2, H4, H6), 3 vacíos (H1 y los dos de la H4) y 1 carga (H4).
 
+### H8 · Resumen del dueño
+- **Feliz.** **Dado** que terminó la semana (de lunes a domingo), **cuando** llega el lunes, **entonces** recibo un mail y veo en el panel "Esta semana tu carta evitó N 'no hay' de M agotados" **y** el porcentaje de la semana anterior para comparar.
+- **Feliz (referido).** **Dado** que mi resumen tiene al menos un agotado anticipado, **cuando** toco "Invitar a otro local", **entonces** obtengo un link para compartir. **Y** si ese local crea su cuenta con el link, queda guardado quién lo recomendó (`referido_por`) **y** yo sumo un mes gratis.
+- **Borde (vacío).** **Dado** que en la semana no se marcó ningún agotado, **cuando** llega el lunes, **entonces** veo "Esta semana no se marcaron agotados" con un recordatorio de cómo marcarlos, **y** no aparece la invitación: sin valor no se pide la recomendación.
+- **Borde.** **Dado** que más de 1 de cada 5 agotados quedó "sin dato", **cuando** veo el resumen, **entonces** aparece "El número puede estar incompleto: hubo agotados sin respuesta".
+- **Borde.** **Dado** que el local empezó a usar Resto QR a mitad de semana, **cuando** llega su primer resumen, **entonces** dice "Semana parcial: desde el jueves".
+- **Borde.** **Dado** que soy el dueño, **cuando** miro el resumen, **entonces** veo solo los totales del local, sin quién ni qué puesto marcó cada agotado ([R6](06-requisitos-no-funcionales.md)).
+
 ## Decisión
+
+- **14 dic 2026 (M7):** Juan aprueba los 6 escenarios de la H8: mail de los lunes más el panel, invitación solo si hubo al menos un anticipado, aviso de dato incompleto, semana parcial y solo totales.
 
 - **11 dic 2026 (revisión de la entrega):** H1 suma editar el precio y la foto opcional; H3 pasa a un único QR (borde: reimprimir); la carga de la H4 tiene umbral (1 segundo); la H5 se parte en ver y confirmar, y lo desmarcado al confirmar no cuenta para la North Star.
 

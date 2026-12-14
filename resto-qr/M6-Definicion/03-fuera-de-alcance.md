@@ -2,7 +2,7 @@
 concepto: fuera
 modulo: M6
 estado: ok
-resumen: "Fuera: Quedan pocos, vista de faltantes, resumen del dueño, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión"
+resumen: "Fuera: Quedan pocos, vista de faltantes, alta por su cuenta, sucursales; y nunca pedidos, pagos, delivery ni gestión"
 actualizado: 2026-12-09
 ---
 
@@ -21,7 +21,6 @@ actualizado: 2026-12-09
 |---|---|---|
 | "Quedan pocos" | Fase 2 | Ningún KR del primer trimestre la mide. Entra si el test de usabilidad muestra que el aviso se entiende |
 | Vista de faltantes | Fase 2 | Mejora el pase, pero el MVP ya lo cubre con activar o desactivar |
-| Resumen del dueño | Fase 2 | Solo muestra la North Star; el motivo al desactivar ya la registra |
 | Alta y cobro por su cuenta | Fase 3 | En el piloto, Juan instala cada local |
 | Panel de sucursales | Fase 3 | El piloto es de locales sueltos |
 
@@ -34,6 +33,7 @@ actualizado: 2026-12-09
 
 ## Decisión
 
+- **12 dic 2026 (M7):** el resumen del dueño sale de esta lista y entra al MVP.
 - **9 dic 2026:** aprobado por Juan.
 
 ## Evidencia

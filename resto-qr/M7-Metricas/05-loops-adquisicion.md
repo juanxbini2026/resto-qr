@@ -45,9 +45,12 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 | Output | Un local nuevo llega recomendado por un par, sin que Juan lo busque |
 | Reinversión | El local nuevo llega al "Aha!", recibe su resumen y el ciclo sigue |
 
+- **El resumen es parte del MVP** (desde el 12 dic 2026): se construye, no se manda a mano.
 - **Por qué:** sale después del valor (no es un botón de "compartir" suelto), se apoya en la confianza entre dueños (barrio, proveedores, empleados) y ataca el riesgo del canal: que todo dependa de las horas de Juan.
 - **Cómo se mide:** `cuenta_creada` guarda `referido_por` ([eventos](03-eventos.md)). Métrica: locales nuevos por referido / locales activos, por mes.
 - **Si no hay retención, se frena:** el loop solo arranca en locales que llegaron al "Aha!".
+
+**Cambio respecto de la pre-entrega 6: el resumen del dueño entra al MVP.** En la PE6 quedó en la Fase 2 porque solo mostraba la North Star, que el motivo al desactivar ya registra (RICE 6,4). Al definir el plan de adquisición en el M7 cambió su función: es el **disparador del loop de referidos** (el dueño invita a otro local justo cuando ve el valor) y la **prueba de valor que el dueño ve antes de decidir si paga** al final de la prueba de 30 días (KR 2). Sin el resumen, el loop no arranca y la decisión de pago se toma a ciegas. **Costo:** 1 semana más; el MVP pasa del 38% al 47% del esfuerzo, bajo el tope del 60%. El resto del PRD no cambia. Esta nota va en el PDF de la PE7 y en la nota de cambios de la entrega final (comparada contra el PDF entregado de la PE6).
 
 **Fase posterior: el equipo que cambia de local.** En gastronomía el personal rota mucho: un cocinero o mozo que usó Resto QR lo pide en su próximo local. Es natural y no cuesta nada, pero en el MVP no se puede activar ni medir, porque no se guardan datos de las personas ([R6](../M6-Definicion/06-requisitos-no-funcionales.md)).
 
@@ -57,7 +60,7 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 
 - **12 dic 2026 (M7):** Juan aprueba la venta directa con prospección por Instagram como canal principal, con el riesgo de que dependa de sus horas. Corrige la señal de prospección: no "se terminó el…", que es muy poco probable en Instagram, sino las publicaciones de plato del día, especiales o carta de estación.
 
-- **12 dic 2026 (M7):** Juan elige el referido con un mes gratis desde el resumen semanal para el MVP, y el loop del equipo que cambia de local para una fase posterior. Quedan afuera la historia de Instagram y la marca al pie de la carta.
+- **12 dic 2026 (M7):** Juan elige el referido con un mes gratis desde el resumen semanal para el MVP, y el loop del equipo que cambia de local para una fase posterior. Quedan afuera la historia de Instagram y la marca al pie de la carta. El mismo día, Juan suma el resumen del dueño al MVP como funcionalidad construida, porque el loop depende de él (antes estaba en la Fase 2).
 
 ## Evidencia
 

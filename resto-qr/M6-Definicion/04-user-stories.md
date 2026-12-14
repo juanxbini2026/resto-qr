@@ -2,8 +2,8 @@
 concepto: stories
 modulo: M6
 estado: ok
-resumen: "7 historias, una por funcionalidad del MVP: 3 del dueño (preparar el local), 1 del comensal (la carta) y 3 del equipo (el pase)"
-actualizado: 2026-12-11
+resumen: "8 historias, una por funcionalidad del MVP: 4 del dueño (preparar el local y el resumen), 1 del comensal (la carta) y 3 del equipo (el pase)"
+actualizado: 2026-12-14
 ---
 
 # User stories
@@ -26,15 +26,18 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 | H5 | El pase del equipo | **Como** quien abre el servicio (el primer puesto que entra al panel en el día), **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
 | H6 | El pase del equipo | **Como** cocinero, **quiero** sacar un plato de la carta en un toque cuando se agota, **para** que el próximo comensal no lo pida. | Pilar 1 |
 | H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** responder con un toque si alguien ya lo había pedido, **para** que el local sepa cada semana cuántos "no hay" le evitó la carta. | North Star |
+| H8 | El valor para el dueño | **Como** dueño del local, **quiero** ver cada semana cuántos "no hay" evitó mi carta, **para** saber si Resto QR me sirve y poder recomendárselo a otro local. | North Star · KR 2 · [loop de referidos](../M7-Metricas/05-loops-adquisicion.md) |
 
 **INVEST:**
 - **Valiosa:** cada "para" se ata a una decisión anterior (columna "Se ata a").
 - **Independiente:** no del todo, y se dice explícitamente. La H7 vive dentro del flujo de la H6; la H4 necesita la H1 y la H3; la H5 a la H7 necesitan la H2. Son las [dependencias del M5](../M5-Priorizacion/06-dependencias.md). No se fusionan, porque cada una se prueba por separado.
 - **Negociable:** dicen qué y para qué, no cómo (no hay pantallas ni tecnología).
-- **Estimable y Small:** las 7 suman las 4,5 semanas del MVP ([estimación](../M5-Priorizacion/07-estimacion.md)); ninguna pasa de una semana.
+- **Estimable y Small:** las 8 suman las 5,5 semanas del MVP ([estimación](../M5-Priorizacion/07-estimacion.md)); ninguna pasa de una semana.
 - **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
 
 ## Decisión
+
+- **14 dic 2026 (M7):** Juan aprueba la H8 (resumen del dueño), que entra al MVP porque dispara el loop de referidos. El reporte armado a mano que mencionaba la H7 ya no hace falta: el resumen se construye en el MVP. La H8 depende de la H7 (sin motivo no hay número).
 
 - **11 dic 2026 (revisión de la entrega):** la H1 cubre alta y edición (como en la priorización), con la foto opcional. La H2 suma el puesto "Salón" para el mozo. La H3 pasa a un único QR por local: ningún indicador usa el conteo por mesa, y la idea original fue siempre un solo QR.
 
@@ -44,7 +47,7 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 
 ## Evidencia
 
-- [Alcance](02-alcance.md) (7 funcionalidades en 3 bloques) y [Piezas candidatas](../M5-Priorizacion/01-piezas.md).
+- [Alcance](02-alcance.md) (8 funcionalidades en 4 bloques) y [Piezas candidatas](../M5-Priorizacion/01-piezas.md).
 - Roles del [contexto del PRD](01-prd-contexto.md).
 
 ## Preguntas abiertas

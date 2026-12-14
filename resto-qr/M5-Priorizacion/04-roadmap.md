@@ -17,8 +17,8 @@ actualizado: 2026-12-07
 
 | Fase | Objetivo | Funcionalidades | ¿Cómo sé que se logró? |
 |---|---|---|---|
-| **1 · MVP** (Now, primer trimestre) | La carta dice la verdad en el piloto | 10, 3, 8, 1, 2, 6, 5 | Los 3 KR del OKR y la línea base de la North Star registrada |
-| **2 · Mejoras** (Next, segundo trimestre) | Que el pase llegue a todos y el dueño vea el valor | 4 "quedan pocos" · 7 vista de faltantes · 9 resumen del dueño | La North Star sube respecto de la línea base · "quedan pocos" en menos de 1 de cada 5 platos |
+| **1 · MVP** (Now, primer trimestre) | La carta dice la verdad en el piloto | 10, 3, 8, 1, 2, 6, 5, 9 | Los 3 KR del OKR y la línea base de la North Star registrada |
+| **2 · Mejoras** (Next, segundo trimestre) | Que el pase llegue a todos | 4 "quedan pocos" · 7 vista de faltantes | La North Star sube respecto de la línea base · "quedan pocos" en menos de 1 de cada 5 platos |
 | **3 · Crecimiento** (Later, años 2 y 3) | De 2 locales a 10 o más | 11 alta y cobro por su cuenta · 12 panel de sucursales | Locales que arrancan y pagan sin la instalación de Juan |
 
 - Sin fechas exactas: horizontes.
@@ -27,6 +27,7 @@ actualizado: 2026-12-07
 
 ## Decisión
 
+- **12 dic 2026 (M7):** el 9 (resumen del dueño) pasa de la Fase 2 al MVP, porque dispara el loop de referidos.
 - **6 dic 2026.** En la Fase 2 no se pone un número para la North Star: sin línea base no hay meta honesta.
 
 ## Evidencia
