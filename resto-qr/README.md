@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** cierre de coherencia y detalles técnicos (abandono antes de cargar, muestras chicas), después el PDF de la pre-entrega 7 y el revisor de entregas. Subirla el viernes 18 (vence el sábado 19 a las 13:00).
+**Próximo paso:** armar el PDF de la pre-entrega 7 desde el M7, con el cierre de coherencia y su diagrama; después el revisor de entregas. Subirla el viernes 18 (vence el sábado 19 a las 13:00).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.

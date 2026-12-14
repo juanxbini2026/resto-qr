@@ -22,7 +22,7 @@ actualizado: 2026-12-12
 | `cuenta_creada` | local, fecha, `referido_por` (local que lo recomendó, si lo hay; lo carga Juan al instalar) | [Funnel](02-funnel.md) paso 3 (fin de la adquisición) · [loop de referidos](05-loops-adquisicion.md) |
 | `qr_impreso` | local, fecha | Funnel paso 3 (local preparado) |
 | `carta_confirmada` | local, puesto, hora | Funnel paso 4 · [KR 3](../M4-Estrategia/07-key-results.md) · [KPI 3](../M4-Estrategia/08-kpi-guardias.md) · KR 1 |
-| `carta_abierta` | local, hora, tiempo de carga, origen (QR u otro) | Funnel paso 5 · KPI 1 · guardia de carga (**R1**) · KR 3 (primer escaneo del día) |
+| `carta_abierta` | local, hora, origen (QR u otro), tiempo de carga (o "abandonada") | Funnel paso 5 · KPI 1 · guardia de carga (**R1**) · KR 3 (primer escaneo del día) |
 | `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato) | **North Star** · funnel pasos 6 y 7 · KPI 2 · KR 1 |
 | `plato_reactivado` | local, puesto, plato, hora | Exclusión de la North Star: un agotado reactivado dentro del minuto fue un toque por error |
 | `no_hay_recuperado` | local, fecha del servicio, respuesta (cuántos, ninguno o salteada) | North Star (los recuperados cuentan como no anticipados) · KPI 2 |
@@ -53,11 +53,14 @@ actualizado: 2026-12-12
 
 - **Ventana:** semanal (lunes a domingo), sumando todos los locales.
 - **Percentil 95:** se ordenan los tiempos de la semana de menor a mayor y se toma el valor que deja abajo al 95%. Con 200 escaneos, es el número 190. Se calcula por separado para cada requisito: R1 se cumple si el percentil 95 de los tiempos de carga es de 3 s o menos; R2, si el percentil 95 de los tiempos de propagación es de 5 s o menos.
-- **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. Se guarda en `carta_abierta` y se mide sobre todas las aperturas con origen QR, sin separar por red (el navegador del iPhone no informa el tipo de conexión). El "con 4G" del requisito se verifica antes del lanzamiento, simulando una conexión 4G lenta en el navegador.
+- **Semanas con pocos datos:** con menos de 100 mediciones en la semana, el percentil 95 es casi la medición más lenta y no dice nada. En ese caso se reportan la mediana, el máximo y la cantidad de mediciones, y el percentil 95 se calcula recién con 100 o más. Vale para R1 y R2.
+- **R1 (carga ≤ 3 s):** lo mide el celular del comensal, desde que abre el link hasta que ve los platos. `carta_abierta` se registra **al abrir el link** y se completa con el tiempo de carga cuando aparecen los platos. Si nunca aparecen (el comensal se fue antes), queda como "abandonada": cuenta como más de 3 s para el R1 y no cuenta como exposición para la North Star, así el número no sale mejor de lo que es por perder a los que se van. Se mide sobre todas las aperturas con origen QR, sin separar por red (el navegador del iPhone no informa el tipo de conexión). El "con 4G" del requisito se verifica antes del lanzamiento, simulando una conexión 4G lenta en el navegador.
 - **R2 (cambio ≤ 5 s):** la carta abierta recibe el cambio con la hora del servidor en que se guardó, y avisa al servidor cuando lo muestra. Las dos horas son del servidor, así que no importa si el reloj del celular está mal. Se guarda en `cambio_visto`.
 - **Tráfico interno** (U3: limpiar el tráfico interno): el QR impreso lleva un enlace con una marca propia (`…/carta?origen=qr`). Solo cuenta como comensal la apertura con esa marca; el botón "Ver mi carta" del panel, un link copiado o una prueba en la instalación quedan como origen "otro" y no cuentan.
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** `carta_abierta` se registra al abrir el link; si la carta nunca carga queda "abandonada" (cuenta como más de 3 s y no como exposición). Con menos de 100 mediciones en la semana se reportan la mediana, el máximo y la cantidad, en vez del percentil 95.
 
 - **14 dic 2026 (revisión del M7):** se suman `plato_reactivado` (para excluir los toques por error) y `no_hay_recuperado` (la respuesta del día siguiente no tiene plato ni puesto, y si se saltea queda "sin dato" en vez de dar 100% en el KPI 2). `plato_agotado` deja el campo "origen". Límite declarado: los recuperados no tienen puesto, así que el KPI 2 por puesto solo ve lo marcado en el servicio.
 
