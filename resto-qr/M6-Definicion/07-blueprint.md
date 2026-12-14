@@ -1,8 +1,8 @@
 ---
 concepto: blueprint
 modulo: M6
-estado: borrador
-resumen: "4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; el D está dibujado, falta revisar su ubicación en el tablero"
+estado: ok
+resumen: "4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; dibujados en FigJam"
 actualizado: 2026-12-14
 ---
 
@@ -58,7 +58,7 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 
 ## Decisión
 
-- **14 dic 2026 (M7):** se suma el flujo D (resumen del lunes, H8) y se dibuja en el mismo tablero de FigJam. El conector de Figma llegó al límite del plan Starter antes de acomodarlo al lado de los otros tres.
+- **14 dic 2026 (M7):** se suma el flujo D (resumen del lunes, H8) y se dibuja en el mismo tablero de FigJam. Juan confirma con una captura que quedó a la derecha del flujo C, sin encimarse.
 
 - **11 dic 2026 (revisión de la entrega):** el flujo C pasa a un único QR por local; se redibuja.
 
@@ -73,4 +73,3 @@ Tres flujos, un diagrama por flujo, en un mismo tablero de FigJam. Cada caso bor
 
 ## Preguntas abiertas
 
-- **14 dic 2026:** revisar dónde quedó el flujo D en el tablero y ponerlo a la derecha del flujo C (a mano, o con el conector cuando se renueve el límite).
