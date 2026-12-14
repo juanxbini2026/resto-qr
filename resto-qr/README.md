@@ -16,7 +16,7 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** el revisor de producto sobre el M7 y el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** resolver lo que dejó el revisor del M7: la North Star contra el valor real (y el texto "evitó N" del resumen), los eventos que faltan (reactivación y recuperación), los KPIs que se pisan, el "Aha!", el paso 4 y el riesgo propio de Instagram. Después, el PDF de la pre-entrega 7 (vence el 19 dic).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
@@ -81,11 +81,11 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 |---|---|---|
 | [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 12 funcionalidades, cada una rastreada a una entrega anterior; beneficios y QR de cocina descartados |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | RICE con el alcance en días de servicio de un piloto de 4 locales (104) y el impacto atado a la North Star |
-| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | MVP: 8 de 12 funcionalidades, 5,5 de 11,75 semanas (47% del esfuerzo). El resumen del dueño entra el 12 dic por el loop |
+| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | MVP: 8 de 12 funcionalidades, 6 de 12,25 semanas (49% del esfuerzo). El resumen del dueño entra el 12 dic por el loop |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: la carta dice la verdad en el piloto · Next: el pase llega a todos · Later: de 2 a 10 o más locales |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | 12 funcionalidades con puesto RICE y prioridad final separados; las 8 del MVP cumplen la Definition of Ready |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR del local bloquean al MVP; el motivo bloquea al resumen; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 5,5 el MVP (con el resumen del dueño) |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 12,25 en total, 6 el MVP (49%, con el resumen del dueño) |
 
 ### M6 · Definición · 100 % · leer
 ¿Qué se construye exactamente? → entrega: La spec para construir

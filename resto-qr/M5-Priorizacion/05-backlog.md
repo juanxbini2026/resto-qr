@@ -26,7 +26,7 @@ Dos columnas, como pidió la devolución de la PE5: el **puesto por RICE** orden
 | 5 | 1 | Carta QR solo con lo disponible | 2.º (312) | MVP | Orden RICE |
 | 6 | 6 | Confirmar la carta al llegar | 4.º (208) | MVP | Orden RICE |
 | 7 | 5 | Motivo al desactivar | 5.º (89,6) | MVP | Orden RICE: mide la North Star |
-| 8 | 9 | Resumen del dueño | 10.º (6,4) | MVP | **Excepción del loop**: dispara el referido ([loop](../M7-Metricas/05-loops-adquisicion.md)) |
+| 8 | 9 | Resumen del dueño | 10.º (5,3) | MVP | **Excepción por crecimiento** (límite declarado de RICE): dispara el referido ([loop](../M7-Metricas/05-loops-adquisicion.md)) |
 | 9 | 4 | "Quedan pocos" | 3.º (224) | Fase 2 | **Excepción**: ningún KR la mide y depende del test de usabilidad |
 | 10 | 7 | Vista de faltantes | 6.º (89,6) | Fase 2 | Orden RICE |
 | 11 | 12 | Panel de sucursales | 11.º (3,25) | Fase 3 | Visión, no score |
@@ -43,9 +43,9 @@ Dos columnas, como pidió la devolución de la PE5: el **puesto por RICE** orden
 | Formato de historia | ✅ | [User stories](../M6-Definicion/04-user-stories.md) H1 a H8 |
 | Criterios claros | ✅ | 32 escenarios en [Criterios Gherkin](../M6-Definicion/05-criterios-gherkin.md) |
 | Dependencias resueltas o anotadas | ✅ | [Dependencias](06-dependencias.md) |
-| Estimada | ✅ | [Estimación](07-estimacion.md) de Juan en semanas (PE5), más 1 semana del resumen |
+| Estimada | ✅ | [Estimación](07-estimacion.md) de Juan en semanas (PE5), más el resumen reestimado en 1,5 semanas |
 | Medición definida | ✅ | Un evento por paso en [Eventos](../M7-Metricas/03-eventos.md) |
-| Entra en un sprint | ✅ | Ninguna pasa de 1 semana |
+| Entra en un sprint | ✅ | Sprints de 2 semanas: la más grande es la H8, con 1,5 |
 
 ## Decisión
 

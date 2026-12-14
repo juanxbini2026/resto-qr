@@ -33,13 +33,15 @@ actualizado: 2026-12-07
 | 8 | Usuarios por puesto | 104 | 1 | 80% | 1 | **83,2** |
 | 3 | Cargar platos y precios | 30 | 1 | 80% | 1 | **24** |
 | 10 | QR del local | 4 | 1 | 100% | 0,25 | **16** |
-| 9 | Resumen del dueño | 16 | 0,5 | 80% | 1 | **6,4** |
+| 9 | Resumen del dueño | 16 | 1 | 50% | 1,5 | **5,3** |
 | 12 | Panel de sucursales | 26 | 0,5 | 50% | 2 | **3,25** |
 | 11 | Alta y cobro por su cuenta | 26 | 0,5 | 50% | 3 | **2,17** |
 
 **Límite declarado:** como el alcance se mide en el piloto, RICE no valora el crecimiento. Las funcionalidades 11 y 12 van a la Fase 3 por la visión, no por el score.
 
 ## Decisión
+
+- **14 dic 2026 (M7):** se recalcula el RICE del resumen del dueño con su función nueva (disparar el loop y mostrar el valor antes del pago): impacto de 0,5 a 1, confianza de 80% a 50% (el loop no está probado) y esfuerzo de 1 a 1,5. El score baja de 6,4 a 5,3 y sigue 10.º; entra al MVP por el límite declarado de RICE, no por el score.
 
 - **6 dic 2026:** RICE con la unidad de alcance en días de servicio. Revisión 1: el alcance cuenta los días en que se usa la funcionalidad (no los de lo que habilita).
 

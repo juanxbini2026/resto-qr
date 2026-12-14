@@ -32,7 +32,7 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 - **Valiosa:** cada "para" se ata a una decisión anterior (columna "Se ata a").
 - **Independiente:** no del todo, y se dice explícitamente. La H7 vive dentro del flujo de la H6; la H4 necesita la H1 y la H3; la H5 a la H7 necesitan la H2. Son las [dependencias del M5](../M5-Priorizacion/06-dependencias.md). No se fusionan, porque cada una se prueba por separado.
 - **Negociable:** dicen qué y para qué, no cómo (no hay pantallas ni tecnología).
-- **Estimable y Small:** las 8 suman las 5,5 semanas del MVP ([estimación](../M5-Priorizacion/07-estimacion.md)); ninguna pasa de una semana.
+- **Estimable y Small:** las 8 suman las 6 semanas del MVP ([estimación](../M5-Priorizacion/07-estimacion.md)); ninguna pasa de un sprint de 2 semanas (la H8, la más grande, lleva 1,5).
 - **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
 
 ## Decisión
