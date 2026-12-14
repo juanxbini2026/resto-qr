@@ -38,11 +38,11 @@ actualizado: 2026-12-12
 | Campo | Valor |
 |---|---|
 | Nombre | % de agotados anticipados |
-| Fórmula | `plato_agotado` con respuesta "anticipado" / todos los `plato_agotado` con respuesta (anticipado + no anticipado) |
+| Fórmula | `plato_agotado` "anticipado" con al menos un `carta_abierta` (no interno) posterior en el mismo día / (anticipados + no anticipados) |
 | Evento | `plato_agotado` |
 | Ventana | Semanal, de lunes a domingo |
 | Agregación | Sumada entre locales (total de anticipados / total de agotados), no promedio de porcentajes |
-| Exclusiones | Plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
+| Exclusiones | Agotado "sin exposición": nadie abrió la carta después de marcarlo ese día · plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
 | Recuperación | Los "no hay" sin marcar que se registran al día siguiente entran con origen "recuperado" y cuentan como no anticipados |
 | Quién la mira | Juan, cada lunes, por local y en total. El dueño ve el total semanal de su local |
 | Señal de alerta | Que las respuestas "sin dato" pasen de 1 de cada 5: la North Star deja de ser confiable |
@@ -56,6 +56,8 @@ actualizado: 2026-12-12
 - **Tráfico interno:** los escaneos desde un dispositivo con un acceso del panel abierto se marcan como internos y no cuentan (U3: limpiar el tráfico interno).
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** la ficha suma la condición de exposición: un anticipado cuenta solo si después hubo un escaneo no interno ese día.
 
 - **12 dic 2026 (M7):** Juan aprueba los 6 eventos, la ficha operativa de la North Star y el método de R1 y R2 (percentil 95 semanal, horas del servidor, sin tráfico interno). Responde a las devoluciones de la PE4 (ficha) y de la PE6 (medición de R1 y R2).
 

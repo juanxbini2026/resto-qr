@@ -25,7 +25,7 @@ actualizado: 2026-12-12
 | 4 | **Activación** | Local preparado: platos cargados, accesos por puesto y QR impreso (H1 a H3, agrupados en una macro-etapa) | QR impreso | **Tiempo y datos: el más caro** |
 | 5 | Activación | Primer servicio con la carta confirmada (H5) | Carta confirmada | 1 minuto |
 | 6 | Activación | Primer comensal que escanea | Primer escaneo | — |
-| 7 | **"Aha!"** | **Primer agotado anticipado**: un plato marcado en pleno servicio que nadie había pedido | Agotado con "¿Alguien ya lo había pedido?" → No | 2 toques |
+| 7 | **"Aha!"** | **Primer agotado anticipado**: un plato marcado en pleno servicio que nadie había pedido y que después vio algún comensal en la carta (requiere el paso 6) | Agotado con "¿Alguien ya lo había pedido?" → No | 2 toques |
 
 **Después del "Aha!":** retención (el [KPI 3](../M4-Estrategia/08-kpi-guardias.md): sigue confirmando la carta en la semana 4) y revenue (el [KR 2](../M4-Estrategia/07-key-results.md): paga después de los 30 días).
 

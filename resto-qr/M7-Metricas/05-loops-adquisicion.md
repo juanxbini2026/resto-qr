@@ -40,7 +40,7 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 
 | Paso del loop | En Resto QR |
 |---|---|
-| Input | El dueño recibe su resumen de la semana: "esta semana tu carta evitó 12 'no hay'". Es su "Aha!" hecho número |
+| Input | El dueño recibe su resumen de la semana: "esta semana tu carta avisó a tiempo 12 de 15 agotados: quien la abrió después ya no los vio". Es su "Aha!" hecho número |
 | Acción | Debajo del resumen: "¿Conocés otro local con carta que cambia? Si se suma, tenés un mes gratis" |
 | Output | El link abre un WhatsApp a Juan ("Me recomendó <local>"): un local nuevo llega recomendado por un par, sin que Juan lo busque. Entra al [funnel](02-funnel.md) directo en el paso 2 (la demo) |
 | Reinversión | El local nuevo llega al "Aha!", recibe su resumen y el ciclo sigue |

@@ -26,7 +26,7 @@ actualizado: 2026-12-14
 | **El pase del equipo** (cada día) | Confirmar la carta al llegar | Quien abre el servicio | El servicio arranca sin platos que no hay (KR 3) |
 | | Activar o desactivar un plato | Quien sabe qué hay | El agotado desaparece de la carta en un toque |
 | | Motivo al desactivar | Quien sabe qué hay | Registra si el agotado fue anticipado: mide la North Star desde el primer día |
-| **El valor para el dueño** (cada semana) | Resumen del dueño | Dueño | Ve cuántos "no hay" evitó su carta y puede invitar a otro local ([loop](../M7-Metricas/05-loops-adquisicion.md), KR 2) |
+| **El valor para el dueño** (cada semana) | Resumen del dueño | Dueño | Ve cuántos agotados avisó a tiempo su carta y puede invitar a otro local ([loop](../M7-Metricas/05-loops-adquisicion.md), KR 2) |
 
 **Plataforma:** la carta del comensal es una página web (sin instalar nada). El panel del equipo es una app instalada en el celular o en la computadora del local.
 

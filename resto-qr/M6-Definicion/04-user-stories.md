@@ -25,8 +25,8 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 | H4 | La carta del comensal | **Como** comensal sentado a la mesa, **quiero** ver en el celular solo los platos que hay hoy, **para** elegir rápido sin que me rechacen el pedido. | JTBD · pilar 2 |
 | H5 | El pase del equipo | **Como** quien abre el servicio (el primer puesto que entra al panel en el día), **quiero** confirmar la carta del día en una sola pantalla, **para** que el primer comensal no vea platos que hoy no hay. | KR 3 · input 2 |
 | H6 | El pase del equipo | **Como** cocinero, **quiero** sacar un plato de la carta en un toque cuando se agota, **para** que el próximo comensal no lo pida. | Pilar 1 |
-| H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** responder con un toque si alguien ya lo había pedido, **para** que el local sepa cada semana cuántos "no hay" le evitó la carta. | North Star |
-| H8 | El valor para el dueño | **Como** dueño del local, **quiero** ver cada semana cuántos "no hay" evitó mi carta, **para** saber si Resto QR me sirve y poder recomendárselo a otro local. | North Star · KR 2 · [loop de referidos](../M7-Metricas/05-loops-adquisicion.md) |
+| H7 | El pase del equipo | **Como** cocinero que saca un plato, **quiero** responder con un toque si alguien ya lo había pedido, **para** que el local sepa cada semana cuántos agotados avisó a tiempo la carta. | North Star |
+| H8 | El valor para el dueño | **Como** dueño del local, **quiero** ver cada semana cuántos agotados avisó a tiempo mi carta, **para** saber si Resto QR me sirve y poder recomendárselo a otro local. | North Star · KR 2 · [loop de referidos](../M7-Metricas/05-loops-adquisicion.md) |
 
 **INVEST:**
 - **Valiosa:** cada "para" se ata a una decisión anterior (columna "Se ata a").
@@ -36,6 +36,8 @@ Una historia por cada funcionalidad del MVP, en el orden del flujo y con los blo
 - **Testeable:** los criterios están en [Criterios Gherkin](05-criterios-gherkin.md).
 
 ## Decisión
+
+- **14 dic 2026 (revisión del M7):** la H7 y la H8 dicen "agotados avisados a tiempo" en vez de "'no hay' evitados": un anticipado no prueba que se evitó un rechazo.
 
 - **14 dic 2026 (M7):** Juan aprueba la H8 (resumen del dueño), que entra al MVP porque dispara el loop de referidos. El reporte armado a mano que mencionaba la H7 ya no hace falta: el resumen se construye en el MVP. La H8 depende de la H7 (sin motivo no hay número).
 
