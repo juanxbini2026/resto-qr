@@ -2,8 +2,8 @@
 concepto: eventos
 modulo: M7
 estado: ok
-resumen: "8 eventos alcanzan para la North Star, los KR, los KPIs y el funnel. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star"
-actualizado: 2026-12-12
+resumen: "9 eventos alcanzan para la North Star, los KR, los KPIs, el funnel y el loop. R1 y R2: percentil 95 semanal con hora del servidor. Ficha operativa de la North Star"
+actualizado: 2026-12-14
 ---
 
 # Evento por paso
@@ -15,7 +15,7 @@ actualizado: 2026-12-12
 
 ## Desarrollo
 
-### Los 8 eventos
+### Los 9 eventos
 
 | Evento | Qué guarda | Alimenta |
 |---|---|---|
@@ -26,6 +26,7 @@ actualizado: 2026-12-12
 | `plato_agotado` | local, puesto, plato, hora, respuesta (anticipado, no anticipado, sin dato) | **North Star** · funnel pasos 6 y 7 · KPI 2 · KR 1 |
 | `plato_reactivado` | local, puesto, plato, hora | Exclusión de la North Star: un agotado reactivado dentro del minuto fue un toque por error |
 | `no_hay_recuperado` | local, fecha del servicio, respuesta (cuántos, ninguno o salteada) | North Star (los recuperados cuentan como no anticipados) · KPI 2 |
+| `resumen_visto` | local, semana, origen (botón del mail o panel), N y M del resumen | Funnel paso 7 ("Aha!") · [loop de referidos](05-loops-adquisicion.md) |
 | `cambio_visto` | local, plato, hora del servidor al guardar, hora del servidor al recibirlo la carta abierta | **R2** |
 
 - **Fuera del producto:** los pasos 1 y 2 del funnel (contacto y demo) y el pago del KR 2 van en la planilla de Juan, porque en el MVP la venta y el cobro los hace él.
@@ -40,11 +41,11 @@ actualizado: 2026-12-12
 | Campo | Valor |
 |---|---|
 | Nombre | % de agotados anticipados |
-| Fórmula | `plato_agotado` "anticipado" con al menos un `carta_abierta` con origen QR posterior en el mismo día / (anticipados + no anticipados) |
+| Fórmula | `plato_agotado` "anticipado" con al menos un `carta_abierta` con origen QR posterior en el mismo día / (esos anticipados + no anticipados + recuperados con `no_hay_recuperado`) |
 | Evento | `plato_agotado` |
 | Ventana | Semanal, de lunes a domingo |
 | Agregación | Sumada entre locales (total de anticipados / total de agotados), no promedio de porcentajes |
-| Exclusiones | Agotado "sin exposición": nadie abrió la carta después de marcarlo ese día · plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
+| Exclusiones | Anticipado "sin exposición": nadie abrió la carta desde el QR después de marcarlo ese día (el filtro es solo para los anticipados; los no anticipados y los recuperados cuentan siempre) · plato reactivado dentro del minuto (fue un error) · plato desmarcado al confirmar la carta (el comensal nunca lo vio) · respuestas "sin dato" (se cuentan aparte) |
 | Recuperación | Los "no hay" sin marcar que se informan al día siguiente (`no_hay_recuperado`) se suman como no anticipados. Si la pregunta se salteó, ese día queda "sin dato" para el KPI 2 |
 | Quién la mira | Juan, cada lunes, por local y en total. El dueño ve el total semanal de su local |
 | Señal de alerta | Que las respuestas "sin dato" pasen de 1 de cada 5: la North Star deja de ser confiable |
@@ -59,6 +60,8 @@ actualizado: 2026-12-12
 - **Tráfico interno** (U3: limpiar el tráfico interno): el QR impreso lleva un enlace con una marca propia (`…/carta?origen=qr`). Solo cuenta como comensal la apertura con esa marca; el botón "Ver mi carta" del panel, un link copiado o una prueba en la instalación quedan como origen "otro" y no cuentan.
 
 ## Decisión
+
+- **14 dic 2026 (revisión de la PE7):** se suma `resumen_visto`, que se registra cuando el dueño abre el resumen desde el botón del mail del lunes o desde el panel. Es el evento del "Aha!" (paso 7) y el del loop. La abertura del mail en sí no se mide (los clientes de correo la bloquean); por eso el mail lleva un botón. La fórmula de la North Star aplica la exposición solo a los anticipados.
 
 - **14 dic 2026 (revisión del M7):** `carta_abierta` se registra al abrir el link; si la carta nunca carga queda "abandonada" (cuenta como más de 3 s y no como exposición). Con menos de 100 mediciones en la semana se reportan la mediana, el máximo y la cantidad, en vez del percentil 95.
 

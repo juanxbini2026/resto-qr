@@ -25,7 +25,7 @@ actualizado: 2026-12-14
 | 4 | Activación | Primer servicio con la carta confirmada (H5) | `carta_confirmada` | 1 minuto |
 | 5 | Activación | Primer comensal que abre la carta desde el QR | `carta_abierta` con origen QR | — |
 | 6 | Activación | Primer agotado anticipado que vio un comensal: el valor real (H6, H7) | `plato_agotado` "anticipado" + `carta_abierta` desde el QR después | 2 toques |
-| 7 | **"Aha!"** | **El dueño ve su primer resumen con al menos un anticipado** (H8) | Resumen del lunes con N ≥ 1 (se calcula con los eventos de arriba) | — |
+| 7 | **"Aha!"** | **El dueño ve su primer resumen con al menos un anticipado** (H8) | `resumen_visto` de un resumen con N ≥ 1 (el dueño lo abre desde el botón del mail o desde el panel) | — |
 
 **Después del "Aha!":** retención (el [KPI 3](../M4-Estrategia/08-kpi-guardias.md): sigue activo cada semana) y revenue (el [KR 2](../M4-Estrategia/07-key-results.md): paga después de los 30 días).
 
@@ -36,6 +36,8 @@ actualizado: 2026-12-14
 - **Conversión relativa:** se calcula paso a paso (llegan al paso N / llegaron al paso N−1). Con 4 locales en el piloto, sirve para leer cada caso, no para hacer estadística.
 
 ## Decisión
+
+- **14 dic 2026 (revisión de la PE7):** el paso 7 se mide con `resumen_visto`: el resumen generado no alcanza, el dueño tiene que abrirlo.
 
 - **14 dic 2026 (revisión del M7):** Juan aprueba el funnel nuevo de 7 pasos. Aceptar la prueba y preparar el local se agrupan en el "alta asistida" (en el piloto convertiría cerca del 100%); el valor real es el paso 6 y el "Aha!" pasa a ser del dueño: su primer resumen con al menos un anticipado.
 

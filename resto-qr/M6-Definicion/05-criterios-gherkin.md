@@ -60,7 +60,7 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 **Para el blueprint:** 4 errores (H1, H2, H4, H6), 3 vacíos (H1 y los dos de la H4) y 1 carga (H4).
 
 ### H8 · Resumen del dueño
-- **Feliz.** **Dado** que terminó la semana (de lunes a domingo), **cuando** llega el lunes, **entonces** recibo un mail y veo en el panel "Esta semana tu carta avisó a tiempo N de M agotados: quien la abrió después ya no los vio" **y** el porcentaje de la semana anterior para comparar.
+- **Feliz.** **Dado** que terminó la semana (de lunes a domingo), **cuando** llega el lunes, **entonces** recibo un mail con un botón "Ver mi resumen" y veo en el panel "Esta semana tu carta avisó a tiempo N de M agotados: quien la abrió después ya no los vio" **y** el porcentaje de la semana anterior para comparar.
 - **Feliz (referido).** **Dado** que mi resumen tiene al menos un agotado anticipado, **cuando** toco "Invitar a otro local", **entonces** obtengo un link para compartir que abre un WhatsApp a Juan con el mensaje "Me recomendó <mi local>". **Y** si Juan instala ese local, al crear su cuenta carga quién lo recomendó (`referido_por`) **y** yo sumo un mes gratis, que Juan descuenta en el cobro. En el MVP no hay alta ni cobro por cuenta propia (Fase 3).
 - **Borde (vacío).** **Dado** que en la semana no se marcó ningún agotado, **cuando** llega el lunes, **entonces** veo "Esta semana no se marcaron agotados" con un recordatorio de cómo marcarlos, **y** no aparece la invitación: sin valor no se pide la recomendación.
 - **Borde.** **Dado** que más de 1 de cada 5 agotados quedó "sin dato", **cuando** veo el resumen, **entonces** aparece "El número puede estar incompleto: hubo agotados sin respuesta".
@@ -68,6 +68,8 @@ Cada [historia](04-user-stories.md) lleva su camino feliz y sus casos borde. Los
 - **Borde.** **Dado** que soy el dueño, **cuando** miro el resumen, **entonces** veo solo los totales del local, sin quién ni qué puesto marcó cada agotado ([R6](06-requisitos-no-funcionales.md)).
 
 ## Decisión
+
+- **14 dic 2026 (revisión de la PE7):** el mail del resumen lleva el botón "Ver mi resumen"; abrirlo (o verlo en el panel) registra `resumen_visto`.
 
 - **14 dic 2026 (revisión del M7):** en la H5, saltear la pregunta del día siguiente se registra como "salteada" (no como "ninguno").
 
