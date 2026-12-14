@@ -18,7 +18,7 @@ actualizado: 2026-12-07
 | Fase | Objetivo | Funcionalidades | ¿Cómo sé que se logró? |
 |---|---|---|---|
 | **1 · MVP** (Now, primer trimestre) | La carta dice la verdad en el piloto | 10, 3, 8, 1, 2, 6, 5, 9 | Los 3 KR del OKR y la línea base de la North Star registrada |
-| **2 · Mejoras** (Next, segundo trimestre) | Que el pase llegue a todos | 4 "quedan pocos" · 7 vista de faltantes | La North Star sube respecto de la línea base · "quedan pocos" en menos de 1 de cada 5 platos |
+| **2 · Mejoras** (Next, segundo trimestre) | Que el pase llegue a todos | 4 "quedan pocos" · 7 vista de faltantes · historial del resumen y semana en curso (mejora del 9) | La North Star sube respecto de la línea base · "quedan pocos" en menos de 1 de cada 5 platos |
 | **3 · Crecimiento** (Later, años 2 y 3) | De 2 locales a 10 o más | 11 alta y cobro por su cuenta · 12 panel de sucursales | Locales que arrancan y pagan sin la instalación de Juan |
 
 - Sin fechas exactas: horizontes.
