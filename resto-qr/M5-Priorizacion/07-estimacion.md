@@ -28,7 +28,7 @@ actualizado: 2026-12-07
 | 7 | Vista de faltantes | 1 |
 | 8 | Usuarios por puesto | 1 |
 | 9 | Resumen del dueño | 1 |
-| 10 | Hoja de QR de mesa | 0,25 |
+| 10 | QR del local | 0,25 |
 | 11 | Alta y cobro por su cuenta | 3 |
 | 12 | Panel de sucursales | 2 |
 

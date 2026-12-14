@@ -16,14 +16,14 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** alinear el backlog refinado con el M6 (dos columnas, RICE y prioridad final) y la Definition of Ready; dibujar el flujo D en FigJam. Después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
+**Próximo paso:** dibujar el flujo D (resumen del lunes) en FigJam; después, el revisor y el PDF de la pre-entrega 7 (vence el 19 dic).
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
 - Ajustar la pantalla C3 del prototipo: el plato agotado se oculta.
 
 <!-- indice:inicio -->
-**85 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**86 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -74,7 +74,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | KR1 de 0 a 80% de puestos activos por semana · KR2 de 0 a 2 locales pagando · KR3 de 0 a 80% de días con la carta confirmada |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | KPIs: carta en 3 s o menos (comensal) · agotados marcados en el servicio (equipo) · locales activos en la semana 4 (dueño). Guardia: "quedan pocos" en menos de 1 de cada 5 platos |
 
-### M5 · Priorización · 93 %
+### M5 · Priorización · 100 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
@@ -83,8 +83,8 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | RICE con el alcance en días de servicio de un piloto de 4 locales (104) y el impacto atado a la North Star |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | MVP: 8 de 12 funcionalidades, 5,5 de 11,75 semanas (47% del esfuerzo). El resumen del dueño entra el 12 dic por el loop |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: la carta dice la verdad en el piloto · Next: el pase llega a todos · Later: de 2 a 10 o más locales |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Backlog Alta / Media / Baja que corta el ranking de RICE; falta el refinamiento (Definition of Ready) |
-| [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR de mesa bloquean al MVP; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | 12 funcionalidades con puesto RICE y prioridad final separados; las 8 del MVP cumplen la Definition of Ready |
+| [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Usuarios, platos y QR del local bloquean al MVP; el motivo bloquea al resumen; el resumen bloquea al panel de sucursales; el test bloquea la Fase 2 |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Semanas de Juan hasta que un encargado lo usa sin ayuda: 11,75 en total, 4,5 el MVP |
 
 ### M6 · Definición · 94 % · leer

@@ -26,7 +26,7 @@ actualizado: 2026-12-07
 | 7 | Vista de faltantes con aviso en la computadora del local | Pilar 3 |
 | 8 | Usuarios con rol por puesto, desde la app instalada | KR 1 · prototipo E1 |
 | 9 | Resumen semanal para el dueño | Devolución de la PE4 (líneas base) |
-| 10 | QR de mesa: hoja para imprimir | Sin QR no hay carta |
+| 10 | QR del local: hoja para imprimir (uno solo para todas las mesas, desde el 11 dic) | Sin QR no hay carta |
 | 11 | Alta y cobro del local por su cuenta, con ayuda dentro de la app | Crecimiento (visión) |
 | 12 | Panel de varias sucursales para el dueño | Crecimiento (visión) |
 

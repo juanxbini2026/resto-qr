@@ -32,7 +32,7 @@ actualizado: 2026-12-07
 | 7 | Vista de faltantes | 56 | 2 | 80% | 1 | **89,6** |
 | 8 | Usuarios por puesto | 104 | 1 | 80% | 1 | **83,2** |
 | 3 | Cargar platos y precios | 30 | 1 | 80% | 1 | **24** |
-| 10 | Hoja de QR de mesa | 4 | 1 | 100% | 0,25 | **16** |
+| 10 | QR del local | 4 | 1 | 100% | 0,25 | **16** |
 | 9 | Resumen del dueño | 16 | 0,5 | 80% | 1 | **6,4** |
 | 12 | Panel de sucursales | 26 | 0,5 | 50% | 2 | **3,25** |
 | 11 | Alta y cobro por su cuenta | 26 | 0,5 | 50% | 3 | **2,17** |

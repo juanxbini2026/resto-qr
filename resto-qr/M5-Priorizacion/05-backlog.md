@@ -1,9 +1,9 @@
 ---
 concepto: backlog
 modulo: M5
-estado: borrador
-resumen: Backlog Alta / Media / Baja que corta el ranking de RICE; falta el refinamiento (Definition of Ready)
-actualizado: 2026-12-07
+estado: ok
+resumen: "12 funcionalidades con puesto RICE y prioridad final separados; las 8 del MVP cumplen la Definition of Ready"
+actualizado: 2026-12-14
 ---
 
 # Backlog refinado
@@ -15,31 +15,42 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
-**Alta**
-1. 2 · Activar o desactivar — 336
-2. 1 · Carta QR solo con lo disponible — 312
-3. 4 · "Quedan pocos" — 224
-4. 6 · Confirmar la carta al llegar — 208
-5. 8 · Usuarios por puesto — 83,2 · habilitante
-6. 3 · Cargar platos y precios — 24 · habilitante
-7. 10 · Hoja de QR de mesa — 16 · habilitante
+Dos columnas, como pidió la devolución de la PE5: el **puesto por RICE** ordena por valor ([RICE](02-moscow.md)); la **prioridad final** ordena por construcción y respeta las [dependencias](06-dependencias.md). Cada vez que no coinciden, se dice por qué.
 
-**Media** (empate en 89,6: gana el de menor esfuerzo)
-8. 5 · Motivo al desactivar
-9. 7 · Vista de faltantes
+| Prioridad final | # | Funcionalidad | Puesto RICE (score) | Fase | Por qué este lugar |
+|---|---|---|---|---|---|
+| 1 | 8 | Usuarios por puesto | 7.º (83,2) | MVP | **Habilitante**: sin usuarios nadie marca |
+| 2 | 3 | Cargar platos y precios | 8.º (24) | MVP | **Habilitante**: sin platos no hay carta |
+| 3 | 10 | QR del local | 9.º (16) | MVP | **Habilitante**: sin QR el comensal no llega |
+| 4 | 2 | Activar o desactivar | 1.º (336) | MVP | Orden RICE |
+| 5 | 1 | Carta QR solo con lo disponible | 2.º (312) | MVP | Orden RICE |
+| 6 | 6 | Confirmar la carta al llegar | 4.º (208) | MVP | Orden RICE |
+| 7 | 5 | Motivo al desactivar | 5.º (89,6) | MVP | Orden RICE: mide la North Star |
+| 8 | 9 | Resumen del dueño | 10.º (6,4) | MVP | **Excepción del loop**: dispara el referido ([loop](../M7-Metricas/05-loops-adquisicion.md)) |
+| 9 | 4 | "Quedan pocos" | 3.º (224) | Fase 2 | **Excepción**: ningún KR la mide y depende del test de usabilidad |
+| 10 | 7 | Vista de faltantes | 6.º (89,6) | Fase 2 | Orden RICE |
+| 11 | 12 | Panel de sucursales | 11.º (3,25) | Fase 3 | Visión, no score |
+| 12 | 11 | Alta y cobro por su cuenta | 12.º (2,17) | Fase 3 | Visión, no score |
 
-**Baja**
-10. 9 · Resumen del dueño — 6,4
-11. 12 · Panel de sucursales — 3,25
-12. 11 · Alta y cobro por su cuenta — 2,17
+**Reglas:**
+- **Habilitantes:** lo que bloquea al resto va primero aunque su score sea bajo. RICE ordena por valor, pero no ve las dependencias.
+- **Excepciones de fase:** el alcance del MVP lo decide la [regla del must](03-must.md) (habilitantes, lo que mide el OKR y lo que prueba el loop), no solo el score.
 
-**Regla de corte:** donde el score da un salto (208 → 90 → 24).
-**Regla de las habilitantes:** lo que bloquea al resto sube a Alta aunque su score sea bajo. RICE ordena por valor, pero no ve las dependencias.
+### Definition of Ready (las 8 historias del MVP)
+
+| Criterio | Cumple | Dónde |
+|---|---|---|
+| Formato de historia | ✅ | [User stories](../M6-Definicion/04-user-stories.md) H1 a H8 |
+| Criterios claros | ✅ | 32 escenarios en [Criterios Gherkin](../M6-Definicion/05-criterios-gherkin.md) |
+| Dependencias resueltas o anotadas | ✅ | [Dependencias](06-dependencias.md) |
+| Estimada | ✅ | [Estimación](07-estimacion.md) de Juan en semanas (PE5), más 1 semana del resumen |
+| Medición definida | ✅ | Un evento por paso en [Eventos](../M7-Metricas/03-eventos.md) |
+| Entra en un sprint | ✅ | Ninguna pasa de 1 semana |
 
 ## Decisión
 
-- **6 dic 2026:** backlog priorizado.
-- **Falta el refinamiento:** dividir en historias que cumplan la Definition of Ready. Se hace con las user stories de la PE6.
+- **14 dic 2026:** Juan aprueba el backlog refinado: dos columnas (puesto RICE y prioridad final), alineado con el M6 ("quedan pocos" en la Fase 2, un solo QR por local) y con el resumen del dueño en el MVP. Las 8 historias del MVP cumplen la Definition of Ready con la estimación de la PE5.
+- **6 dic 2026:** backlog priorizado (PE5).
 
 ## Evidencia
 
@@ -47,4 +58,4 @@ actualizado: 2026-12-07
 
 ## Preguntas abiertas
 
-- **Score vs. prioridad final (devolución PE5):** mostrar en la tabla del backlog dos columnas, el puesto por RICE y la prioridad final, con la etiqueta "habilitante" en cada excepción al orden numérico.
+- La devolución de la PE5 (dos columnas) queda resuelta; se muestra así en la entrega final.

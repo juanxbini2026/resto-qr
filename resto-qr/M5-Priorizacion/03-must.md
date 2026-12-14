@@ -17,7 +17,7 @@ actualizado: 2026-12-07
 
 **Regla del MVP:** entra lo habilitante, lo que el OKR del primer trimestre necesita para medirse y, desde el 12 dic 2026, lo que el loop de adquisición necesita para probarse en el piloto.
 
-**MVP (Fase 1):** 10 hoja de QR de mesa · 3 cargar platos · 8 usuarios por puesto · 1 carta QR · 2 activar o desactivar · 6 confirmar la carta · 5 motivo al desactivar · 9 resumen del dueño.
+**MVP (Fase 1):** 10 QR del local · 3 cargar platos · 8 usuarios por puesto · 1 carta QR · 2 activar o desactivar · 6 confirmar la carta · 5 motivo al desactivar · 9 resumen del dueño.
 
 - 8 de 12 funcionalidades, pero **5,5 de 11,75 semanas: 47% del esfuerzo** (≤ 60%).
 - **"Quedan pocos" queda afuera** aunque está en Alta: ningún KR del primer trimestre la mide. Entra en la Fase 2 si el test de usabilidad muestra que el aviso se entiende.
