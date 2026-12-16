@@ -47,3 +47,4 @@ actualizado: 2026-12-14
 
 - Línea base de los tres KPIs: sale de las primeras 2 semanas del piloto.
 - La ficha operativa de la North Star va en [Eventos](../M7-Metricas/03-eventos.md).
+- **Viene de la devolución de la PE7:** separar visualmente los KPIs de valor, de operación y de negocio para que se lean rápido.

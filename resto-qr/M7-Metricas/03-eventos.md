@@ -81,3 +81,4 @@ actualizado: 2026-12-14
 ## Preguntas abiertas
 
 - **Viene de la devolución de la PE5:** línea base de la North Star. Sale de las primeras 2 semanas del piloto, antes de mirar los resultados del trimestre.
+- **Viene de la devolución de la PE7:** en el piloto, la North Star y los 3 KPIs se reportan por local, por puesto y por semana, con las reglas de exclusión ya definidas (sin exposición, tráfico interno, semanas con pocos datos).

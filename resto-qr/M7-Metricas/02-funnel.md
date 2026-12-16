@@ -52,3 +52,5 @@ actualizado: 2026-12-14
 
 - ¿El "Aha!" elegido predice la retención? Se valida en el piloto: comparar los locales que siguen activos con los que no, y ver si recibieron un resumen con un anticipado en su primera semana completa.
 - Umbral de conversión por paso: se fija antes de mirar los datos del piloto.
+- **Viene de la devolución de la PE7:** el diagrama del funnel tiene que leerse de un vistazo, con adquisición, activación, valor y retención diferenciados por color o bloque. Se rehace así para la PE8 y la final.
+- **Viene de la devolución de la PE7:** al cerrar el piloto, reemplazar los anchos ilustrativos por las conversiones observadas de cada paso y compararlas con los umbrales. La pregunta de si el "Aha!" predice la retención (arriba) también la marcó el corrector.

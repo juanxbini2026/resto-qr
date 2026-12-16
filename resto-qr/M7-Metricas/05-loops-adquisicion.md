@@ -81,3 +81,4 @@ Cada local cuesta horas de contacto, demo e instalación. No escala y la zona se
 ## Preguntas abiertas
 
 - Loop del equipo: en qué fase entra y cómo se activa sin romper el R6 (por ejemplo, que la persona lo pida por su cuenta). Se ubica al revisar el roadmap.
+- **Viene de la devolución de la PE7:** registrar los resultados por subcanal (mensajes de Instagram, visitas en persona y referidos) para decidir con datos dónde poner las horas.
