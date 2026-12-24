@@ -4,8 +4,8 @@ una_linea: "Carta digital por QR que muestra solo lo que hay hoy, mantenida por 
 cliente: ""
 modo: nuevo
 cursado_hasta: m5
-modulo_actual: m7
-actualizado: 2026-12-14
+modulo_actual: m8
+actualizado: 2026-12-24
 artifact_slug: "01005a2d-3d46-4c3c-8c94-24d78096bf3e"
 artifact_url: "https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF"
 ---
@@ -16,14 +16,14 @@ Producto del curso de Product Manager de Coderhouse (octubre a diciembre de 2026
 
 Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde el módulo 6, el trabajo se hace acá con la skill `/producto`.
 
-**Próximo paso:** Juan revisa el PDF final de la pre-entrega 7 (`entregas/pre-entrega-7/Checkpoint_Modulo7_BiniJuanCruz.pdf`) y lo sube el viernes 18 (vence el sábado 19 a las 13:00). Después, la PE8 (M8, comunicación).
+**Próximo paso:** subir la pre-entrega 8 (aprobada por Juan el 24 dic 2026, vence el 25) y armar la entrega final. En el M8 falta negociación y expectativas.
 
 **Arrastres pendientes:**
 - Test de usabilidad con 5 comensales y 3 encargados, con mayores de 50.
 - Ajustar la pantalla C3 del prototipo: el plato agotado se oculta.
 
 <!-- indice:inicio -->
-**87 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
+**96 % definido** · mapa: https://claude.ai/artifact/18AyQzL5qZaJnBBFTESgwF
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -101,7 +101,7 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | 4 flujos (el comensal, el pase del equipo, preparar el local, el resumen del lunes) con 4 errores, 3 vacíos y 1 carga; dibujados en FigJam |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Pregunta de oro resuelta: el primer comensal es el primer escaneo del día. Quedan 7 preguntas, con supuestos y riesgos; ninguna bloquea construir el MVP |
 
-### M7 · Métricas · 100 % · leer · **acá estamos**
+### M7 · Métricas · 100 % · leer
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
@@ -112,13 +112,13 @@ Los módulos 1 a 5 se migraron el 7 dic 2026 desde las pre-entregas 1 a 5. Desde
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: el cuello natural es preparar el local (valor), que absorbe el alta asistida; en el piloto se espera en el primer anticipado (interacción). Umbral: 3 de 4 locales en la primera semana completa |
 | [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Canal: venta directa a través de Instagram (Juan escribe por mensaje directo). Riesgo: mensajes que no se leen (umbral: 1 de cada 5 responde). Tope: 6 h por local. Loop: referido desde el resumen semanal |
 
-### M8 · Comunicación · 0 % · leer
+### M8 · Comunicación · 75 % · leer · **acá estamos**
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Storytelling](M8-Comunicacion/01-storytelling.md) | ⬜ falta |  |
-| [Propuesta](M8-Comunicacion/02-propuesta.md) | ⬜ falta |  |
-| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ⬜ falta |  |
+| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✅ definido | Idea central: la carta que muestra solo lo que hay ahora, para que el 'no hay' sea cosa del pasado |
+| [Propuesta](M8-Comunicacion/02-propuesta.md) | ✅ definido | MVP de 8 funcionalidades en 6 semanas, piloto con hasta 4 locales, y mejoras y crecimiento después |
+| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✅ definido | 2 locales nuevos que prueben gratis 30 días |
 | [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ⬜ falta |  |
 <!-- indice:fin -->

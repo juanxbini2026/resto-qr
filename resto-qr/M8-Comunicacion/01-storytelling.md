@@ -1,9 +1,9 @@
 ---
 concepto: historia
 modulo: M8
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "Idea central: la carta que muestra solo lo que hay ahora, para que el 'no hay' sea cosa del pasado"
+actualizado: 2026-12-24
 ---
 
 # Storytelling
@@ -15,9 +15,25 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+**Idea central:** "La carta que muestra solo lo que hay ahora, para que el 'no hay' sea cosa del pasado".
+
+| Paso | En Resto QR |
+|---|---|
+| Situación | La carta impresa no cambia, pero la cocina sí |
+| Fricción | El 92% de los comensales pidió algo que no había; es la mayor frustración para el 77% del personal |
+| Transformación | Quien sabe qué hay saca el plato en 2 toques y desaparece de la carta |
+| Resultado | Más agotados avisados antes de pedir (meta: todavía no hay piloto) |
+
+**Consideradas:** "un canal en tiempo real entre la cocina y la mesa" (explica el cómo) y "la rutina que mantiene la carta al día" (es el diferencial).
+
 ## Decisión
 
+- **24 dic 2026:** Juan aprueba la idea central ("la carta que muestra solo lo que hay ahora, para que el 'no hay' sea cosa del pasado") y el deck que la desarrolla.
+
 ## Evidencia
+
+- Encuestas del [veredicto](../M3-Validacion/06-veredicto.md): 13 comensales y 13 personas de 2 locales.
+- Mercado: 67.000 establecimientos gastronómicos nucleados en FEHGRA ([comunicado de cierre de Hotelga, agosto de 2025](https://hotelga.ar.messefrankfurt.com/content/dam/messefrankfurt-argentina/hotelga/press-releases/2024/12_HTG2025_AGO2025_Finaliz%C3%B3_Hotelga_2025.pdf)). Es el total del sector, no el nicho.
 
 ## Preguntas abiertas
 

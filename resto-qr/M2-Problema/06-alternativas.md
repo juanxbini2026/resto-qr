@@ -33,4 +33,5 @@ actualizado: 2026-12-07
 
 ## Preguntas abiertas
 
+- **Corregir en la entrega final (24 dic 2026):** el crecimiento "de 120 a 1.500 restaurantes" que la PE2 atribuye a Loveat es de otra empresa, Waitry (según El Cronista, 2020), y no solo en Argentina.
 - Precio propio: en la PE2 figura USD 50 a 100; desde la PE3 es USD 30 a 50. Unificar en la entrega final.

@@ -44,3 +44,6 @@
 - **14 dic 2026:** los dos detalles técnicos de la medición: `carta_abierta` se registra al abrir el link y queda "abandonada" si la carta nunca carga; con menos de 100 mediciones semanales se reportan mediana, máximo y cantidad en vez del percentil 95. Falta el cierre de coherencia, que se redacta en el PDF.
 - **14 dic 2026:** revisor de entregas sobre la PE7: 90/100. Juan aprueba dos cambios: la exposición filtra solo a los anticipados (con apertura del mismo día; los no anticipados y recuperados cuentan siempre) y el evento `resumen_visto` mide el "Aha!" (botón del mail o panel). Ahora son 9 eventos.
 - **16 dic 2026:** pre-entrega 7 aprobada con 96%. Se destaca la North Star (mide valor real, no actividad). Para mejorar, anotado como preguntas abiertas: funnel más visual por etapas, KPIs separados en valor, operación y negocio, medir por local, puesto y semana, conversiones reales y resultados por subcanal al cerrar el piloto, y una página de síntesis para la PE8.
+
+- **24 dic 2026:** arranca el M8. Storytelling, propuesta y pedido quedan en borrador, y el deck de la pre-entrega 8 está armado (10 diapositivas). Falta el OK de Juan a la idea central y al deck.
+- **24 dic 2026:** Juan aprueba la idea central y el deck de la pre-entrega 8. Storytelling, propuesta y pedido, definidos. Queda negociación y expectativas, y la entrega final.
